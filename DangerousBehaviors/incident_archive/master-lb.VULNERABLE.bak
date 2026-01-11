@@ -1,0 +1,64 @@
+# Master Load Balancer - Single Entry Point for All Services
+# All external traffic from GCP load balancer comes here
+# This nginx instance routes to backend services based on domain
+
+# Map hostnames to backend ports
+# See PORT-REGISTRY.md for complete port assignments
+map $host $backend_port {
+    1776.mrbtechnologies.com       "1776";  # Lumina AI Creative Studio
+    dashboard.mrbtechnologies.com  "8081";  # Dashboard Portal (Flask/SocketIO)
+    scraper.mrbtechnologies.com    "3200";  # Scraper Nexus UI (React/Vite)
+    localai.mrbtechnologies.com    "3100";  # LocalAI Dashboard (Node.js)
+    firstborn.mrbtechnologies.com  "8000";  # Firstborn API
+    ronsauto.mrbtechnologies.com   "8082";  # Future service (TBD)
+    bmi.mrbtechnologies.com        "8083";  # Future service (TBD)
+    plowme.mrbtechnologies.com     "8084";  # Future service (TBD)
+    plow-me.mrbtechnologies.com    "8084";  # Future service (TBD)
+    default                        "8081";  # Default to dashboard
+}
+
+# Single listener on port 8888 for ALL domains
+server {
+    listen 8888;
+    listen [::]:8888;
+    
+    # Accept all *.mrbtechnologies.com
+    server_name ~^.*\.mrbtechnologies\.com$;
+    satisfy any;
+    allow 127.0.0.1;
+    allow 192.168.1.0/24;
+    allow 100.64.0.0/10;
+    auth_basic "Restricted Nexus Access";
+    auth_basic_user_file /etc/nginx/.htpasswd;
+    
+    # Route to backend based on hostname
+    location / {
+        proxy_pass http://127.0.0.1:$backend_port;
+        
+        # Standard proxy headers
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto https;  # Always HTTPS from outside
+        proxy_set_header X-Forwarded-Host $host;
+        
+        # Timeouts
+        proxy_connect_timeout 60s;
+        proxy_send_timeout 120s;
+        proxy_read_timeout 300s;
+        
+        # Buffering
+        proxy_buffering off;
+        proxy_request_buffering off;
+    }
+    
+    # Health check endpoint
+    location /health {
+        access_log off;
+        return 200 "OK\n";
+        add_header Content-Type text/plain;
+    }
+}

@@ -1,0 +1,141 @@
+=== NGINX ACCESS LOGS (ATTACK TRAFFIC) ===
+--- External Traffic via GCP (100.95.8.41) ---
+100.95.8.41 - - [11/Jan/2026:03:34:20 -0500] "GET /assets/index-C_mS-pIm.css HTTP/1.1" 404 15 "https://scraper.mrbtechnologies.com/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:03:34:20 -0500] "GET /assets/index-DznBCwgE.js HTTP/1.1" 404 15 "https://scraper.mrbtechnologies.com/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:03:34:22 -0500] "GET / HTTP/1.1" 200 411 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:03:34:22 -0500] "GET /assets/index-C_mS-pIm.css HTTP/1.1" 404 15 "https://scraper.mrbtechnologies.com/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:03:34:22 -0500] "GET /assets/index-DznBCwgE.js HTTP/1.1" 404 15 "https://scraper.mrbtechnologies.com/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:03:35:24 -0500] "GET / HTTP/1.1" 200 411 "-" "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:03:35:24 -0500] "GET /assets/index-C_mS-pIm.css HTTP/1.1" 404 15 "https://scraper.mrbtechnologies.com/" "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:03:35:24 -0500] "GET /assets/index-DznBCwgE.js HTTP/1.1" 404 15 "https://scraper.mrbtechnologies.com/" "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:03:35:26 -0500] "GET / HTTP/1.1" 200 411 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:03:35:26 -0500] "GET /assets/index-C_mS-pIm.css HTTP/1.1" 404 15 "https://scraper.mrbtechnologies.com/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:03:35:26 -0500] "GET /assets/index-DznBCwgE.js HTTP/1.1" 404 15 "https://scraper.mrbtechnologies.com/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:04:09:04 -0500] "GET / HTTP/1.1" 200 411 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:04:09:04 -0500] "GET /assets/index-C_mS-pIm.css HTTP/1.1" 404 15 "https://scraper.mrbtechnologies.com/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:04:09:04 -0500] "GET /assets/index-DznBCwgE.js HTTP/1.1" 404 15 "https://scraper.mrbtechnologies.com/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:04:09:07 -0500] "GET / HTTP/1.1" 200 411 "-" "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36 (compatible; Google-Read-Aloud; +https://support.google.com/webmasters/answer/1061943)"
+100.95.8.41 - - [11/Jan/2026:04:09:07 -0500] "GET / HTTP/1.1" 200 411 "-" "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36 (compatible; Google-Read-Aloud; +https://support.google.com/webmasters/answer/1061943)"
+100.95.8.41 - - [11/Jan/2026:04:09:07 -0500] "GET / HTTP/1.1" 200 411 "-" "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36 (compatible; Google-Read-Aloud; +https://support.google.com/webmasters/answer/1061943)"
+100.95.8.41 - - [11/Jan/2026:04:09:07 -0500] "GET /assets/index-C_mS-pIm.css HTTP/1.1" 404 15 "https://scraper.mrbtechnologies.com/" "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36 (compatible; Google-Read-Aloud; +https://support.google.com/webmasters/answer/1061943)"
+100.95.8.41 - - [11/Jan/2026:04:09:07 -0500] "GET /assets/index-C_mS-pIm.css HTTP/1.1" 404 15 "https://scraper.mrbtechnologies.com/" "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36 (compatible; Google-Read-Aloud; +https://support.google.com/webmasters/answer/1061943)"
+100.95.8.41 - - [11/Jan/2026:04:09:07 -0500] "GET /assets/index-DznBCwgE.js HTTP/1.1" 404 15 "https://scraper.mrbtechnologies.com/" "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36 (compatible; Google-Read-Aloud; +https://support.google.com/webmasters/answer/1061943)"
+100.95.8.41 - - [11/Jan/2026:04:39:01 -0500] "GET / HTTP/1.1" 200 411 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:04:39:01 -0500] "GET /assets/index-C_mS-pIm.css HTTP/1.1" 404 15 "https://scraper.mrbtechnologies.com/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:04:39:01 -0500] "GET /assets/index-DznBCwgE.js HTTP/1.1" 404 15 "https://scraper.mrbtechnologies.com/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:04:57:43 -0500] "GET / HTTP/1.1" 200 411 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:04:57:43 -0500] "GET /assets/index-DznBCwgE.js HTTP/1.1" 404 15 "https://scraper.mrbtechnologies.com/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:04:57:43 -0500] "GET /assets/index-C_mS-pIm.css HTTP/1.1" 404 15 "https://scraper.mrbtechnologies.com/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:04:57:45 -0500] "GET / HTTP/1.1" 200 411 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:04:57:46 -0500] "GET /assets/index-C_mS-pIm.css HTTP/1.1" 404 15 "https://scraper.mrbtechnologies.com/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:04:57:46 -0500] "GET /assets/index-DznBCwgE.js HTTP/1.1" 404 15 "https://scraper.mrbtechnologies.com/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:04:57:46 -0500] "GET /favicon.ico HTTP/1.1" 404 205 "https://scraper.mrbtechnologies.com/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:04:57:47 -0500] "GET / HTTP/1.1" 200 411 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:04:57:47 -0500] "GET /assets/index-DznBCwgE.js HTTP/1.1" 404 15 "https://scraper.mrbtechnologies.com/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:04:57:47 -0500] "GET /assets/index-C_mS-pIm.css HTTP/1.1" 404 15 "https://scraper.mrbtechnologies.com/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:04:57:47 -0500] "GET / HTTP/1.1" 200 411 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:04:57:48 -0500] "GET /assets/index-C_mS-pIm.css HTTP/1.1" 404 15 "https://scraper.mrbtechnologies.com/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:04:57:48 -0500] "GET /assets/index-DznBCwgE.js HTTP/1.1" 404 15 "https://scraper.mrbtechnologies.com/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:04:57:48 -0500] "GET /favicon.ico HTTP/1.1" 404 205 "https://scraper.mrbtechnologies.com/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:04:57:48 -0500] "GET / HTTP/1.1" 200 411 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:04:57:48 -0500] "GET /assets/index-DznBCwgE.js HTTP/1.1" 404 15 "https://scraper.mrbtechnologies.com/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:04:57:48 -0500] "GET /assets/index-C_mS-pIm.css HTTP/1.1" 404 15 "https://scraper.mrbtechnologies.com/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:04:57:53 -0500] "GET / HTTP/1.1" 200 411 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:04:57:53 -0500] "GET /assets/index-C_mS-pIm.css HTTP/1.1" 404 15 "https://scraper.mrbtechnologies.com/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:04:57:53 -0500] "GET /assets/index-DznBCwgE.js HTTP/1.1" 404 15 "https://scraper.mrbtechnologies.com/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:04:57:54 -0500] "GET / HTTP/1.1" 200 411 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:04:57:54 -0500] "GET /assets/index-C_mS-pIm.css HTTP/1.1" 404 15 "https://scraper.mrbtechnologies.com/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:04:57:54 -0500] "GET /assets/index-DznBCwgE.js HTTP/1.1" 404 15 "https://scraper.mrbtechnologies.com/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:05:21:28 -0500] "GET /favicon.ico HTTP/1.1" 404 195 "https://scraper.mrbtechnologies.com/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:05:21:37 -0500] "GET / HTTP/1.1" 200 411 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:05:21:37 -0500] "GET /assets/index-C_mS-pIm.css HTTP/1.1" 404 15 "https://scraper.mrbtechnologies.com/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+100.95.8.41 - - [11/Jan/2026:05:21:37 -0500] "GET /assets/index-DznBCwgE.js HTTP/1.1" 404 15 "https://scraper.mrbtechnologies.com/" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+
+--- Lateral Movement form S23 (192.168.1.31) ---
+/var/log/nginx/access.log:192.168.1.31 - - [11/Jan/2026:01:52:43 -0500] "GET / HTTP/1.1" 200 2004 "-" "Mozilla/5.0"
+/var/log/nginx/access.log:192.168.1.31 - - [11/Jan/2026:01:52:43 -0500] "GET /nice%20ports%2C/Tri%6Eity.txt%2ebak HTTP/1.0" 404 207 "-" "-"
+/var/log/nginx/access.log:192.168.1.31 - - [11/Jan/2026:01:52:59 -0500] "GET / HTTP/1.1" 200 5155 "-" "-"
+/var/log/nginx/access.log:192.168.1.31 - - [11/Jan/2026:01:54:00 -0500] "GET / HTTP/1.1" 200 2004 "-" "Mozilla/5.0"
+/var/log/nginx/access.log:192.168.1.31 - - [11/Jan/2026:01:54:00 -0500] "GET /nice%20ports%2C/Tri%6Eity.txt%2ebak HTTP/1.0" 404 207 "-" "-"
+/var/log/nginx/access.log:192.168.1.31 - - [11/Jan/2026:01:54:17 -0500] "GET / HTTP/1.1" 200 5155 "-" "-"
+/var/log/nginx/access.log:192.168.1.31 - - [11/Jan/2026:02:00:48 -0500] "GET / HTTP/1.1" 200 2004 "-" "Mozilla/5.0"
+/var/log/nginx/access.log:192.168.1.31 - - [11/Jan/2026:02:00:49 -0500] "GET /nice%20ports%2C/Tri%6Eity.txt%2ebak HTTP/1.0" 404 207 "-" "-"
+/var/log/nginx/access.log:192.168.1.31 - - [11/Jan/2026:02:01:05 -0500] "GET / HTTP/1.1" 200 5155 "-" "-"
+/var/log/nginx/access.log:192.168.1.31 - - [11/Jan/2026:02:01:19 -0500] "GET / HTTP/1.1" 200 2004 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+/var/log/nginx/access.log:192.168.1.31 - - [11/Jan/2026:02:01:20 -0500] "GET /assets/index-DBghthsx.js HTTP/1.1" 200 318625 "http://192.168.1.60/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+/var/log/nginx/access.log:192.168.1.31 - - [11/Jan/2026:02:01:20 -0500] "GET /assets/icon.svg HTTP/1.1" 404 205 "http://192.168.1.60/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+/var/log/nginx/access.log:192.168.1.31 - - [11/Jan/2026:02:01:20 -0500] "GET /api/auth/google-client-id HTTP/1.1" 200 70 "http://192.168.1.60/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+/var/log/nginx/access.log:192.168.1.31 - - [11/Jan/2026:02:03:17 -0500] "GET / HTTP/1.1" 200 2004 "-" "Mozilla/5.0"
+/var/log/nginx/access.log:192.168.1.31 - - [11/Jan/2026:02:03:18 -0500] "GET /nice%20ports%2C/Tri%6Eity.txt%2ebak HTTP/1.0" 404 207 "-" "-"
+/var/log/nginx/access.log:192.168.1.31 - - [11/Jan/2026:02:03:34 -0500] "GET / HTTP/1.1" 200 5155 "-" "-"
+/var/log/nginx/access.log:192.168.1.31 - - [11/Jan/2026:02:09:37 -0500] "GET / HTTP/1.1" 200 2004 "-" "Mozilla/5.0"
+/var/log/nginx/access.log:192.168.1.31 - - [11/Jan/2026:02:09:38 -0500] "GET /nice%20ports%2C/Tri%6Eity.txt%2ebak HTTP/1.0" 404 207 "-" "-"
+/var/log/nginx/access.log:192.168.1.31 - - [11/Jan/2026:02:09:54 -0500] "GET / HTTP/1.1" 200 5155 "-" "-"
+/var/log/nginx/access.log:192.168.1.31 - - [11/Jan/2026:02:10:07 -0500] "GET / HTTP/1.1" 200 2004 "-" "Mozilla/5.0"
+/var/log/nginx/access.log:192.168.1.31 - - [11/Jan/2026:02:10:07 -0500] "GET /nice%20ports%2C/Tri%6Eity.txt%2ebak HTTP/1.0" 404 207 "-" "-"
+/var/log/nginx/access.log:192.168.1.31 - - [11/Jan/2026:02:10:12 -0500] "GET / HTTP/1.1" 200 5155 "-" "-"
+/var/log/nginx/access.log:192.168.1.31 - - [11/Jan/2026:02:15:06 -0500] "GET / HTTP/1.1" 200 2004 "-" "Mozilla/5.0"
+/var/log/nginx/access.log:192.168.1.31 - - [11/Jan/2026:02:15:06 -0500] "GET /nice%20ports%2C/Tri%6Eity.txt%2ebak HTTP/1.0" 404 207 "-" "-"
+/var/log/nginx/access.log:192.168.1.31 - - [11/Jan/2026:02:15:22 -0500] "GET / HTTP/1.1" 200 5155 "-" "-"
+/var/log/nginx/access.log:192.168.1.31 - - [11/Jan/2026:02:16:52 -0500] "GET / HTTP/1.1" 200 2004 "-" "Mozilla/5.0"
+/var/log/nginx/access.log:192.168.1.31 - - [11/Jan/2026:02:16:53 -0500] "GET /nice%20ports%2C/Tri%6Eity.txt%2ebak HTTP/1.0" 404 207 "-" "-"
+/var/log/nginx/access.log:192.168.1.31 - - [11/Jan/2026:02:17:09 -0500] "GET / HTTP/1.1" 200 5155 "-" "-"
+/var/log/nginx/access.log.1:192.168.1.31 - - [10/Jan/2026:21:12:50 -0500] "GET / HTTP/1.1" 200 2004 "-" "Mozilla/5.0"
+/var/log/nginx/access.log.1:192.168.1.31 - - [10/Jan/2026:21:12:51 -0500] "GET /nice%20ports%2C/Tri%6Eity.txt%2ebak HTTP/1.0" 404 207 "-" "-"
+/var/log/nginx/access.log.1:192.168.1.31 - - [10/Jan/2026:21:13:07 -0500] "GET / HTTP/1.1" 200 5155 "-" "-"
+/var/log/nginx/access.log.1:192.168.1.31 - - [10/Jan/2026:21:29:18 -0500] "GET / HTTP/1.1" 200 2004 "-" "Mozilla/5.0"
+/var/log/nginx/access.log.1:192.168.1.31 - - [10/Jan/2026:21:29:18 -0500] "GET /nice%20ports%2C/Tri%6Eity.txt%2ebak HTTP/1.0" 404 207 "-" "-"
+/var/log/nginx/access.log.1:192.168.1.31 - - [10/Jan/2026:21:29:34 -0500] "GET / HTTP/1.1" 200 5155 "-" "-"
+/var/log/nginx/access.log.1:192.168.1.31 - - [10/Jan/2026:22:00:09 -0500] "GET / HTTP/1.1" 200 2004 "-" "Mozilla/5.0"
+/var/log/nginx/access.log.1:192.168.1.31 - - [10/Jan/2026:22:00:09 -0500] "GET /nice%20ports%2C/Tri%6Eity.txt%2ebak HTTP/1.0" 404 207 "-" "-"
+/var/log/nginx/access.log.1:192.168.1.31 - - [10/Jan/2026:22:00:26 -0500] "GET / HTTP/1.1" 200 5155 "-" "-"
+
+--- Lateral Movement form S20? (192.168.1.72) ---
+/var/log/nginx/access.log:192.168.1.72 - - [11/Jan/2026:02:40:05 -0500] "GET /health HTTP/1.1" 404 207 "-" "curl/8.17.0"
+
+=== MALICIOUS PROCESS SNAPSHOTS ===
+- **Symptom:** Multiple `bash` processes consuming 18-30% CPU each (aggregate 100%+ CPU usage).
+- **Process Activity:** Strange `bash` parent-child trees and hidden working directories in `/tmp/.ice-unix/...`.
+- **Lateral Impact:** High heat and "thermal/moisture" alarm triggered on a Samsung S23 smartphone (IP `192.168.1.31`) on the same network.
+- **System Impact:** Global slowdown and successful lateral movement via SSH to mobile devices.
+
+---
+
+## 2. Malicious Components Identified
+
+### A. The Persistence Script (`/tmp/cc.txt`)
+
+
+=== NETWORK SCAN EVIDENCE ===
+S23 MAC Address Confirmation:
+192.168.1.31 at f8:89:d2:e5:b7:37 [ether] on eno1
+
+=== SSH LATERAL MOVEMENT TARGETS ===
+|1|0ZExvImoi8EMat1lMn58XucupWc=|9ZbbHUBeyjwHJi17VANybCaTx1Q=
+|1|3CzgCdCn1eHcuSp5CWiw5ei4YCc=|2OVltfyoxfzGRH2q27ISENBO7pE=
+|1|3KvcuxSDs0S/YUVqiqeP+yVxbCQ=|BdJ1mPmt9vu/UP8Mwq7f4Vp4qgg=
+|1|4FjDeUFbTtdaNWmqerlp8x6SNIg=|OazTsFFpVY1oOzkzEj+Y/ZO7kU4=
+|1|4o/pGuBdIULnOv+n6F+L6yznoAI=|YGxGLqqN1IryRGiVppQRGqIMocg=
+|1|7j7Fxp+5sc/sTh/wT5L8T+TI8wM=|2fulAC6qzBcDkChYZwYULm+BlmI=
+|1|9fpLk72N3bx9yXZtjMbjx2lkY+I=|M9G2viqWwt2Y/dpB/GFvgGHIsxk=
+|1|a2IHXiNWakW/Cbz/OULoVRJXYDc=|TBn3jCiPzuWTB547lFWvRbb9R80=
+|1|APSrXgTemJ+YkHYy9nRfFd3InrI=|2GGia144Zdu29gc6uDui/wz6oVs=
+|1|HCmKPMRHfujEJRzZxL6Me7XEqR4=|453tjljgDqJaB5Da0HIjpE7puMM=
+|1|hz2SuwnxytCjB2X1PAh6XmLxiuw=|4EqSAVBvwzZ9C1ocJsPm+xt1dgs=
+|1|Jloghg/1w2/mcW6KhvSh5sRIhu8=|rapISYOlVM8Ppfa/Fn+JDvVaWyM=
+|1|LD7anI5l/0tzkDoerj4gCfpfWEM=|G95hCGjRNAm3pTY4O2YlTlakcFc=
+|1|mdybSxh+VkCs4Cvlcb96n9AeR7o=|gtxzSHjGUPIoU4wvihdSKdk4awQ=
+|1|n83zZIDStea7FSvXCW1hiZ0jgcw=|5IXKqRqfkDMpTLG5ETeCd6VA5vg=
+|1|OhwzZPsrZFqW4ASP41D5FNIGykg=|r90DNAYcctMYYYKXlMiP9EkSXII=
+|1|qcmdB+JnUyCL5/wsaw+InwGLGdg=|QMxsKqRzdK/XJaJ/ZGkyQlk0OMU=
+|1|rmn8aZC1noFeaNLoNPBgxojlRu0=|wM0KTOlKZZXL3PJyDCc+YOv8da8=
+|1|ScaoXAP68tCbx/NNLP5KIo71p8A=|2JXcGGpI8nkf7mYfdG1DfuLMRmQ=
+|1|ua01cupDyW1BlHthx2INh1NuxmU=|K9NViYE2wiu8FbkwYhzhcW1oWCY=
+|1|uenLF3RGjJLQCm7vkxVwFBsHkEk=|f+RFAvWkXzp8b3V4FLmJgMnnJC4=
+|1|UGZr0i5tnZz5nMxoqY3AZYKphvU=|p3A/YNnqzfaFz4eVTmaS8aOmRJ0=
+|1|WcR/GkNPXQ2i2UUjO7M5nc4EZ/o=|uSFPtgxp2fF9QJZTc2ocRZvYJDw=
+|1|wDjFsfxvPnBtvaBIES3p4aajqx8=|msvNaf7I5UScCYNlcfjZDTqFQMs=
+|1|wVSFf0krRmDnMuGK53JUHOnurjo=|zjFECuevbGPAsuM6B47SaJzT5OE=
+|1|Xazup97AZ0sIAGWysDXD81tuYzw=|icuXnqS967SkSkupOQnwzEBXs0k=
+|1|Y2ZzhR5KN3j45VqyP+xhtSEAIiI=|CP2VFG+y4iRMb7YQD1jkLZ5B+yY=
+34.72.59.25

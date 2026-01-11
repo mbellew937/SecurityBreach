@@ -1,0 +1,1094 @@
+2026-01-11T00:00:20.830109-05:00 alienstallion polkitd[1922]: Lost the name org.freedesktop.PolicyKit1 - exiting
+2026-01-11T00:00:25.120921-05:00 alienstallion systemd-logind[1949]: Failed to abandon session scope, ignoring: Transport endpoint is not connected
+2026-01-11T00:00:25.120971-05:00 alienstallion systemd-logind[1949]: Session c1 logged out. Waiting for processes to exit.
+2026-01-11T00:00:25.121092-05:00 alienstallion (sd-pam): pam_unix(chrome-remote-desktop:session): session closed for user mrb937
+2026-01-11T00:00:25.121168-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:00:25.121227-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:00:25.121365-05:00 alienstallion (-desktop): pam_unix(chrome-remote-desktop:session): session opened for user mrb937(uid=1000) by (uid=0)
+2026-01-11T00:00:25.121504-05:00 alienstallion gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session closed for user gdm
+2026-01-11T00:00:31.533834-05:00 alienstallion CRON[683146]: pam_unix(cron:session): session closed for user root
+2026-01-11T00:00:32.891040-05:00 alienstallion dbus-daemon[688143]: [system] Rejected send message, 2 matched rules; type="method_call", sender=":1.0" (uid=1000 pid=3190 comm="(sd-pam)" label="unconfined") interface="org.freedesktop.login1.Manager" member="ReleaseSession" error name="(unset)" requested_reply="0" destination="org.freedesktop.login1" (bus)
+2026-01-11T00:00:32.891303-05:00 alienstallion (sd-pam): pam_systemd(chrome-remote-desktop:session): Failed to release session: Access denied
+2026-01-11T00:00:57.912749-05:00 alienstallion dbus-daemon[688143]: [system] Failed to activate service 'org.freedesktop.login1': timed out (service_start_timeout=25000ms)
+2026-01-11T00:00:57.977458-05:00 alienstallion gdm-launch-environment]: pam_systemd(gdm-launch-environment:session): Failed to release session: Failed to activate service 'org.freedesktop.login1': timed out (service_start_timeout=25000ms)
+2026-01-11T00:00:57.978268-05:00 alienstallion (-desktop): pam_systemd(chrome-remote-desktop:session): Failed to create session: Failed to activate service 'org.freedesktop.login1': timed out (service_start_timeout=25000ms)
+2026-01-11T00:00:57.979753-05:00 alienstallion systemd-logind[1949]: Failed to abandon session scope, ignoring: Transport endpoint is not connected
+2026-01-11T00:00:57.979825-05:00 alienstallion systemd-logind[1949]: Session c2 logged out. Waiting for processes to exit.
+2026-01-11T00:01:26.976684-05:00 alienstallion dbus-daemon[688143]: [system] Failed to activate service 'org.freedesktop.login1': timed out (service_start_timeout=25000ms)
+2026-01-11T00:01:41.999232-05:00 alienstallion polkitd[691885]: Loading rules from directory /etc/polkit-1/rules.d
+2026-01-11T00:01:42.049902-05:00 alienstallion polkitd[691885]: Loading rules from directory /usr/share/polkit-1/rules.d
+2026-01-11T00:01:42.977603-05:00 alienstallion polkitd[691885]: Finished loading, compiling and executing 22 rules
+2026-01-11T00:01:42.978891-05:00 alienstallion polkitd[691885]: Acquired the name org.freedesktop.PolicyKit1 on the system bus
+2026-01-11T00:02:18.328466-05:00 alienstallion dbus-daemon[688143]: [system] Failed to activate service 'org.freedesktop.login1': timed out (service_start_timeout=25000ms)
+2026-01-11T00:06:49.183420-05:00 alienstallion PackageKit: uid 1000 is trying to obtain org.freedesktop.packagekit.system-sources-refresh auth (only_trusted:0)
+2026-01-11T00:06:49.187939-05:00 alienstallion PackageKit: uid 1000 failed to obtain auth
+2026-01-11T00:07:27.441668-05:00 alienstallion cockpit-session: pam_unix(cockpit:session): session opened for user mrb937(uid=1000) by mrb937(uid=0)
+2026-01-11T00:07:52.470677-05:00 alienstallion dbus-daemon[688143]: [system] Failed to activate service 'org.freedesktop.login1': timed out (service_start_timeout=25000ms)
+2026-01-11T00:07:52.470961-05:00 alienstallion cockpit-session: pam_systemd(cockpit:session): Failed to create session: Failed to activate service 'org.freedesktop.login1': timed out (service_start_timeout=25000ms)
+2026-01-11T00:07:54.638790-05:00 alienstallion sudo:   mrb937 : PWD=/ ; USER=root ; COMMAND=/usr/bin/cockpit-bridge --privileged
+2026-01-11T00:07:54.639362-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T00:07:57.480793-05:00 alienstallion realmd[700142]: Loaded settings from: /usr/lib/realmd/realmd-defaults.conf /usr/lib/realmd/realmd-distro.conf
+2026-01-11T00:07:57.480969-05:00 alienstallion realmd[700142]: holding daemon: startup
+2026-01-11T00:07:57.481034-05:00 alienstallion realmd[700142]: starting service
+2026-01-11T00:07:57.481734-05:00 alienstallion realmd[700142]: GLib-GIO: Using cross-namespace EXTERNAL authentication (this will deadlock if server is GDBus < 2.73.3)
+2026-01-11T00:07:57.484389-05:00 alienstallion realmd[700142]: connected to bus
+2026-01-11T00:07:57.503415-05:00 alienstallion realmd[700142]: GLib-GIO: _g_io_module_get_default: Found default implementation local (GLocalVfs) for ‘gio-vfs’
+2026-01-11T00:07:57.546860-05:00 alienstallion realmd[700142]: released daemon: startup
+2026-01-11T00:07:57.547949-05:00 alienstallion realmd[700142]: claimed name on bus: org.freedesktop.realmd
+2026-01-11T00:07:57.553294-05:00 alienstallion realmd[700142]: client using service: :1.79
+2026-01-11T00:07:57.553408-05:00 alienstallion realmd[700142]: holding daemon: :1.79
+2026-01-11T00:08:22.205716-05:00 alienstallion dbus-daemon[688143]: [system] Failed to activate service 'org.freedesktop.login1': timed out (service_start_timeout=25000ms)
+2026-01-11T00:08:28.529724-05:00 alienstallion dbus-daemon[688143]: [system] Failed to activate service 'org.freedesktop.fwupd': timed out (service_start_timeout=25000ms)
+2026-01-11T00:08:47.437583-05:00 alienstallion dbus-daemon[688143]: [system] Failed to activate service 'org.freedesktop.login1': timed out (service_start_timeout=25000ms)
+2026-01-11T00:09:06.922045-05:00 alienstallion sshd[701578]: Accepted password for mrb937 from 192.168.1.31 port 62850 ssh2
+2026-01-11T00:09:06.946684-05:00 alienstallion sshd[701578]: pam_unix(sshd:session): session opened for user mrb937(uid=1000) by mrb937(uid=0)
+2026-01-11T00:09:12.533592-05:00 alienstallion dbus-daemon[688143]: [system] Failed to activate service 'org.freedesktop.login1': timed out (service_start_timeout=25000ms)
+2026-01-11T00:09:12.533871-05:00 alienstallion sshd[701578]: pam_systemd(sshd:session): Failed to create session: Failed to activate service 'org.freedesktop.login1': timed out (service_start_timeout=25000ms)
+2026-01-11T00:09:38.446000-05:00 alienstallion dbus-daemon[688143]: [system] Failed to activate service 'org.freedesktop.login1': timed out (service_start_timeout=25000ms)
+2026-01-11T00:14:16.427047-05:00 alienstallion sudo:   mrb937 : TTY=pts/3 ; PWD=/home/mrb937 ; USER=root ; COMMAND=/usr/bin/pkill zgyq76pt
+2026-01-11T00:14:16.427969-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T00:14:16.480235-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:14:36.717858-05:00 alienstallion sudo:   mrb937 : TTY=pts/3 ; PWD=/home/mrb937 ; USER=root ; COMMAND=/usr/bin/ls -l /proc//exe
+2026-01-11T00:14:36.718357-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T00:14:36.720065-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:14:42.695881-05:00 alienstallion sudo:   mrb937 : TTY=pts/3 ; PWD=/home/mrb937 ; USER=root ; COMMAND=/usr/bin/pkill zgyq76pt
+2026-01-11T00:14:42.696590-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T00:14:42.723310-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:14:55.745141-05:00 alienstallion kscreenlocker_greet: pam_unix(kde:auth): authentication failure; logname= uid=1000 euid=1000 tty= ruser= rhost=  user=mrb937
+2026-01-11T00:18:21.477304-05:00 alienstallion sudo:   mrb937 : TTY=pts/2 ; PWD=/home/mrb937 ; USER=root ; COMMAND=/usr/bin/ls -l /proc//exe
+2026-01-11T00:18:21.477751-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T00:18:21.479485-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:19:32.997587-05:00 alienstallion sudo:   mrb937 : TTY=pts/2 ; PWD=/home/mrb937 ; USER=root ; COMMAND=/usr/bin/crontab -l
+2026-01-11T00:19:32.998030-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T00:19:33.021935-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:20:30.855889-05:00 alienstallion sudo:   mrb937 : TTY=pts/2 ; PWD=/home/mrb937 ; USER=root ; COMMAND=/usr/bin/ls -al /tmp
+2026-01-11T00:20:30.856423-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T00:20:31.025808-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:27:32.353631-05:00 alienstallion sudo:   mrb937 : TTY=pts/12 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/netstat -tunapl
+2026-01-11T00:27:32.354524-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:27:32.486596-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:28:01.485432-05:00 alienstallion sudo:   mrb937 : TTY=pts/12 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/grep -lR zgyq76pt /mnt/websites
+2026-01-11T00:28:01.485997-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:28:24.556726-05:00 alienstallion sudo:   mrb937 : TTY=pts/17 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/journalctl -n 100
+2026-01-11T00:28:24.557493-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:28:25.012002-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:28:33.704838-05:00 alienstallion sudo:   mrb937 : TTY=pts/17 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/dmesg
+2026-01-11T00:28:33.705617-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:28:33.739945-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:28:53.716591-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/grep -r zgyq76pt /var/log
+2026-01-11T00:28:53.717039-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:29:22.900786-05:00 alienstallion sudo:   mrb937 : TTY=pts/21 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/journalctl --since '15 minutes ago'
+2026-01-11T00:29:22.901274-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:29:25.831443-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:29:28.325235-05:00 alienstallion sudo:   mrb937 : TTY=pts/21 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/find / -name zgyq76pt
+2026-01-11T00:29:28.325779-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:29:43.482658-05:00 alienstallion sudo:   mrb937 : TTY=pts/23 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/find /var/tmp /usr/local/bin /opt -name zgyq76pt
+2026-01-11T00:29:43.483105-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:29:54.457278-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:30:39.462017-05:00 alienstallion sudo:   mrb937 : TTY=pts/25 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/find /home/mrb937 /tmp /var/tmp /dev/shm -name zgyq76pt
+2026-01-11T00:30:39.462604-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:31:00.452478-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:31:10.336440-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/journalctl --since '30 minutes ago'
+2026-01-11T00:31:10.337030-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:31:11.413986-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:31:16.695295-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/journalctl --since '30 minutes ago'
+2026-01-11T00:31:16.696747-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:31:17.572495-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:31:20.491317-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/dmesg
+2026-01-11T00:31:20.492034-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:31:20.549877-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:31:37.287006-05:00 alienstallion sudo:   mrb937 : TTY=pts/20 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/lsof
+2026-01-11T00:31:37.287491-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:31:50.274304-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:32:01.185066-05:00 alienstallion sudo:   mrb937 : TTY=pts/20 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/ls -la /var/spool/cron/crontabs
+2026-01-11T00:32:01.185948-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:32:01.188378-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:32:01.194620-05:00 alienstallion sudo:   mrb937 : TTY=pts/20 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/cat /var/spool/cron/crontabs/mrb937
+2026-01-11T00:32:01.195228-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:32:01.196783-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:32:04.075786-05:00 alienstallion sudo:   mrb937 : TTY=pts/17 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/journalctl --since '1 hour ago'
+2026-01-11T00:32:04.076303-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:32:08.008850-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:32:09.281860-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/ls -la /var/spool/cron/crontabs
+2026-01-11T00:32:09.282465-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:32:09.284701-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:32:09.290942-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/ls -la /etc/cron.d /etc/cron.daily /etc/cron.hourly /etc/cron.monthly /etc/cron.weekly
+2026-01-11T00:32:09.371705-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:32:09.424934-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:32:09.434097-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/cat /etc/crontab
+2026-01-11T00:32:09.434787-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:32:09.681288-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:32:16.992207-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:32:20.375134-05:00 alienstallion sudo:   mrb937 : TTY=pts/17 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/grep -r zgyq76pt /tmp
+2026-01-11T00:32:20.375840-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:32:46.597073-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:33:25.331266-05:00 alienstallion sudo:   mrb937 : TTY=pts/17 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/find / -name cc.txt
+2026-01-11T00:33:25.331747-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:33:27.995623-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/grep -r cc.txt /
+2026-01-11T00:33:27.996014-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:33:33.787220-05:00 alienstallion sudo:   mrb937 : TTY=pts/25 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/tail -n 1000 /var/log/syslog
+2026-01-11T00:33:33.787801-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:33:33.791397-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:33:36.690935-05:00 alienstallion sudo:   mrb937 : TTY=pts/25 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/tail -n 1000 /var/log/kern.log
+2026-01-11T00:33:36.691462-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:33:37.077374-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:33:46.248920-05:00 alienstallion sudo:   mrb937 : TTY=pts/26 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/tail -n 1000 /var/log/audit/audit.log
+2026-01-11T00:33:46.249596-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:33:46.251510-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:34:03.886197-05:00 alienstallion sudo:   mrb937 : TTY=pts/26 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/pkill grep
+2026-01-11T00:34:03.886761-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:34:03.953860-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:34:03.954593-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:34:03.960760-05:00 alienstallion sudo:   mrb937 : TTY=pts/26 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/pkill find
+2026-01-11T00:34:03.961432-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:34:03.999477-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:34:04.090941-05:00 alienstallion sudo: message repeated 3 times: [ pam_unix(sudo:session): session closed for user root]
+2026-01-11T00:35:09.683555-05:00 alienstallion sudo:   mrb937 : TTY=pts/17 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/cat /root/.ssh/authorized_keys
+2026-01-11T00:35:09.684124-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:35:09.686501-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:35:17.304238-05:00 alienstallion sudo:   mrb937 : TTY=pts/17 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/lsof +L1
+2026-01-11T00:35:17.304850-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:35:18.401607-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:35:22.999666-05:00 alienstallion sudo:   mrb937 : TTY=pts/17 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/pkill -9 find
+2026-01-11T00:35:23.000158-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:35:23.037557-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:35:23.043249-05:00 alienstallion sudo:   mrb937 : TTY=pts/17 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/pkill -9 grep
+2026-01-11T00:35:23.043812-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:35:23.080499-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:35:28.464431-05:00 alienstallion sudo:   mrb937 : TTY=pts/12 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/chmod 644 /etc/cron.d/anacron /etc/cron.d/auto-upgrade /etc/cron.d/certbot /etc/cron.d/e2scrub_all /etc/cron.d/sysstat /etc/cron.d/zfsutils-linux /etc/cron.daily/0anacron /etc/cron.daily/apport /etc/cron.daily/apt-compat /etc/cron.daily/chrome-remote-desktop /etc/cron.daily/dpkg /etc/cron.daily/google-chrome /etc/cron.daily/logrotate /etc/cron.daily/man-db /etc/cron.daily/sysstat /etc/cron.daily/termius-app /etc/cron.hourly/* /etc/cron.monthly/0anacron /etc/cron.weekly/0anacron /etc/cron.weekly/man-db
+2026-01-11T00:35:28.465019-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:35:28.513460-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:37:22.672840-05:00 alienstallion sudo:   mrb937 : TTY=pts/12 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/grep -rE zgyq76pt|cc.txt /var/log/auth.log
+2026-01-11T00:37:22.673353-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:37:22.768669-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:37:44.690487-05:00 alienstallion sudo:   mrb937 : TTY=pts/12 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/ls -la /var/log/nginx/
+2026-01-11T00:37:44.691019-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:37:44.693578-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:37:44.700880-05:00 alienstallion sudo:   mrb937 : TTY=pts/12 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/tail -n 100 /var/log/nginx/access.log
+2026-01-11T00:37:44.701372-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:37:44.703093-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:38:10.599629-05:00 alienstallion sudo:   mrb937 : TTY=pts/12 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/cat /etc/systemd/system/firstborn.service
+2026-01-11T00:38:10.600278-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:38:10.602404-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:38:46.639308-05:00 alienstallion sudo:   mrb937 : TTY=pts/12 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/lsof -i :8001
+2026-01-11T00:38:46.639937-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:38:46.768400-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:39:04.788315-05:00 alienstallion sudo:   mrb937 : TTY=pts/12 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/lsof -i :8899
+2026-01-11T00:39:04.788898-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:39:04.905962-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:40:12.456912-05:00 alienstallion sudo:   mrb937 : TTY=pts/17 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/apt-get update
+2026-01-11T00:40:12.457401-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:40:18.974051-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:40:18.980581-05:00 alienstallion sudo:   mrb937 : TTY=pts/17 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/apt-get install -y apache2-utils
+2026-01-11T00:40:18.981057-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:40:39.504679-05:00 alienstallion dbus-daemon[688143]: [system] Failed to activate service 'org.freedesktop.login1': timed out (service_start_timeout=25000ms)
+2026-01-11T00:41:01.860713-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/htpasswd -bc /etc/nginx/.htpasswd mrb_admin BZG2lFlNWUY6PGMW
+2026-01-11T00:41:01.861600-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:41:01.865055-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:41:14.116817-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/sed -i '/server_name ~^.*\\\\.mrbtechnologies\\\\.com\\$;/a \\    auth_basic "Restricted Nexus Access";\\n    auth_basic_user_file /etc/nginx/.htpasswd;' /etc/nginx/sites-enabled/master-lb
+2026-01-11T00:41:14.117375-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:41:14.120118-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:41:14.130492-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/sbin/nginx -t
+2026-01-11T00:41:14.131633-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:41:14.197855-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:41:14.204257-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/systemctl reload nginx
+2026-01-11T00:41:14.204854-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:41:14.270663-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:41:19.576685-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/lsof -i -P -n
+2026-01-11T00:41:19.577469-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:41:19.833510-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:41:21.045824-05:00 alienstallion dbus-daemon[688143]: [system] Failed to activate service 'org.freedesktop.login1': timed out (service_start_timeout=25000ms)
+2026-01-11T00:41:23.548059-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/lsof -i :8081
+2026-01-11T00:41:23.548664-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:41:23.677977-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:41:24.510140-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:41:31.073666-05:00 alienstallion sudo:   mrb937 : TTY=pts/17 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/ls -la /etc/cron.d /etc/cron.daily /etc/cron.hourly /etc/cron.monthly /etc/cron.weekly
+2026-01-11T00:41:31.074254-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:41:31.077297-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:43:07.248124-05:00 alienstallion sudo:   mrb937 : TTY=pts/17 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/tailscale status
+2026-01-11T00:43:07.248868-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:43:09.294563-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:43:12.280076-05:00 alienstallion sudo:   mrb937 : TTY=pts/17 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/systemctl status tailscaled
+2026-01-11T00:43:12.280876-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:43:15.764819-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/systemctl unmask tailscaled
+2026-01-11T00:43:15.765444-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:43:15.772211-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:43:22.804650-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/lsattr /etc/systemd/system/tailscaled.service
+2026-01-11T00:43:22.805285-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:43:22.807367-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:43:22.814513-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/chattr -i /etc/systemd/system/tailscaled.service
+2026-01-11T00:43:22.815090-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:43:22.856182-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:43:22.862663-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/rm /etc/systemd/system/tailscaled.service
+2026-01-11T00:43:22.863191-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:43:22.865565-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:43:22.874334-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/systemctl unmask tailscaled
+2026-01-11T00:43:22.875099-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:43:25.720158-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:43:25.726569-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/systemctl start tailscaled
+2026-01-11T00:43:25.727166-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:43:25.736313-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:43:29.623312-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/chattr -i /etc/systemd/system/tailscaled.service
+2026-01-11T00:43:29.623857-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:43:29.625903-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:43:29.632675-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/systemctl unmask tailscaled
+2026-01-11T00:43:29.633435-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:43:30.012203-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:43:30.018563-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/systemctl daemon-reload
+2026-01-11T00:43:30.019083-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:43:30.384191-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:43:30.389841-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/systemctl start tailscaled
+2026-01-11T00:43:30.390326-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:43:30.395339-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:43:30.403792-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/systemctl status tailscaled
+2026-01-11T00:43:30.404524-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:43:30.419024-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:43:34.358443-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/find /etc /lib /run -name tailscaled.service -ls
+2026-01-11T00:43:34.358794-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:43:34.835070-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:43:38.188537-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/chattr -R -i /etc/systemd/system/
+2026-01-11T00:43:38.189082-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:43:38.287306-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:43:38.294627-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/rm /etc/systemd/system/tailscaled.service
+2026-01-11T00:43:38.295171-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:43:38.297022-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:43:38.303452-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/systemctl unmask tailscaled
+2026-01-11T00:43:38.303971-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:43:38.690099-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:43:38.696355-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/systemctl daemon-reload
+2026-01-11T00:43:38.697118-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:43:39.075433-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:43:39.081533-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/systemctl start tailscaled
+2026-01-11T00:43:39.082237-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:43:39.091525-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:43:39.098068-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/tailscale status
+2026-01-11T00:43:39.098663-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:43:41.158749-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:43:43.791847-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/ls -la /lib/systemd/system/tailscaled.service /run/systemd/system/tailscaled.service
+2026-01-11T00:43:43.792465-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:43:43.795915-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:43:46.441755-05:00 alienstallion sudo:   mrb937 : TTY=pts/3 ; PWD=/home/mrb937 ; USER=root ; COMMAND=/usr/bin/grep accepted /var/log/auth.log
+2026-01-11T00:43:46.442372-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T00:43:46.454333-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:43:47.581235-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/chattr -i /run/systemd/system/tailscaled.service
+2026-01-11T00:43:47.581904-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:43:47.584199-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:43:47.591875-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/rm /run/systemd/system/tailscaled.service
+2026-01-11T00:43:47.592544-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:43:47.595204-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:43:47.602491-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/systemctl daemon-reload
+2026-01-11T00:43:47.603042-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:43:47.989343-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:43:47.998344-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/systemctl start tailscaled
+2026-01-11T00:43:47.998920-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:43:48.004934-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:43:59.076282-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/apt-get install --reinstall -y tailscale
+2026-01-11T00:43:59.076876-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:44:20.826981-05:00 alienstallion sudo:   mrb937 : TTY=pts/3 ; PWD=/home/mrb937 ; USER=root ; COMMAND=/usr/bin/lastb
+2026-01-11T00:44:20.827693-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T00:44:20.844647-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:44:25.836627-05:00 alienstallion dbus-daemon[688143]: [system] Failed to activate service 'org.freedesktop.login1': timed out (service_start_timeout=25000ms)
+2026-01-11T00:44:40.476236-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:44:43.973399-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/lsattr /usr/sbin/tailscaled /usr/bin/tailscale
+2026-01-11T00:44:43.973898-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:44:44.083805-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:44:44.091273-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/chattr -i /usr/sbin/tailscaled /usr/bin/tailscale
+2026-01-11T00:44:44.091902-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:44:44.094641-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:44:44.101248-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/lsattr /usr/sbin/tailscaled /usr/bin/tailscale
+2026-01-11T00:44:44.101788-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:44:44.103806-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:44:47.159852-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/apt-get install --reinstall -y tailscale
+2026-01-11T00:44:47.160732-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:45:01.577392-05:00 alienstallion CRON[759243]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T00:45:01.599573-05:00 alienstallion CRON[759243]: pam_unix(cron:session): session closed for user root
+2026-01-11T00:45:12.758587-05:00 alienstallion dbus-daemon[688143]: [system] Failed to activate service 'org.freedesktop.login1': timed out (service_start_timeout=25000ms)
+2026-01-11T00:45:29.238868-05:00 alienstallion sudo:   mrb937 : TTY=pts/21 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/systemctl unmask tailscaled
+2026-01-11T00:45:29.239507-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:45:29.600571-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:45:29.607151-05:00 alienstallion sudo:   mrb937 : TTY=pts/21 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/systemctl enable tailscaled
+2026-01-11T00:45:29.607661-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:45:29.970524-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:45:29.977532-05:00 alienstallion sudo:   mrb937 : TTY=pts/21 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/systemctl start tailscaled
+2026-01-11T00:45:29.978035-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:45:32.303915-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:45:32.311376-05:00 alienstallion sudo:   mrb937 : TTY=pts/21 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/tailscale status
+2026-01-11T00:45:32.312099-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:45:34.480613-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:45:39.436476-05:00 alienstallion sudo:   mrb937 : TTY=pts/21 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/sed -i '/auth_basic "Restricted Nexus Access";/i \\    satisfy any;\\n    allow 127.0.0.1;\\n    allow 192.168.1.0/24;\\n    allow 100.64.0.0/10;' /etc/nginx/sites-enabled/master-lb
+2026-01-11T00:45:39.437031-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:45:39.540352-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:45:39.550102-05:00 alienstallion sudo:   mrb937 : TTY=pts/21 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/sbin/nginx -t
+2026-01-11T00:45:39.550642-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:45:39.581276-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:45:39.588945-05:00 alienstallion sudo:   mrb937 : TTY=pts/21 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/systemctl reload nginx
+2026-01-11T00:45:39.589719-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:45:39.620667-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:45:41.978040-05:00 alienstallion sudo:   mrb937 : TTY=pts/21 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/tailscale status
+2026-01-11T00:45:41.978653-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:45:41.985557-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:45:49.113623-05:00 alienstallion dbus-daemon[688143]: [system] Failed to activate service 'org.freedesktop.login1': timed out (service_start_timeout=25000ms)
+2026-01-11T00:45:51.580124-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:45:51.585482-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/systemctl daemon-reload
+2026-01-11T00:45:51.585930-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:45:51.920042-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:45:51.926358-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/systemctl restart tailscaled
+2026-01-11T00:45:51.926886-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:45:55.169872-05:00 alienstallion dbus-daemon[688143]: [system] Failed to activate service 'org.freedesktop.resolve1': timed out (service_start_timeout=25000ms)
+2026-01-11T00:45:56.294363-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:45:56.301380-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/tailscale status
+2026-01-11T00:45:56.302096-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:45:58.453095-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:46:20.173555-05:00 alienstallion dbus-daemon[688143]: [system] Failed to activate service 'org.freedesktop.resolve1': timed out (service_start_timeout=25000ms)
+2026-01-11T00:47:57.971419-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/lsattr /etc/passwd /etc/shadow /etc/sudoers /etc/ssh/sshd_config /usr/bin/sudo /usr/bin/ssh
+2026-01-11T00:47:57.972217-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:47:58.018357-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:47:58.025547-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/pkill -f 'grep -r research/execute'
+2026-01-11T00:47:58.026172-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:47:58.070560-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:47:58.077890-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/pkill -f 'find /'
+2026-01-11T00:47:58.078560-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:47:58.116035-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:48:02.381900-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/cat /etc/nginx/.htpasswd
+2026-01-11T00:48:02.382695-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:48:02.438521-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:48:32.965572-05:00 alienstallion dbus-daemon[688143]: [system] Failed to activate service 'org.freedesktop.resolve1': timed out (service_start_timeout=25000ms)
+2026-01-11T00:48:58.852164-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/pkill -9 -f 'grep -r research/execute'
+2026-01-11T00:48:58.852643-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:52:37.968482-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/apt-get install -y libpam-google-authenticator
+2026-01-11T00:52:37.969162-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:53:09.862206-05:00 alienstallion dbus-daemon[688143]: [system] Failed to activate service 'org.freedesktop.login1': timed out (service_start_timeout=25000ms)
+2026-01-11T00:53:12.014081-05:00 alienstallion sudo:   mrb937 : TTY=pts/21 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/kill -9 748357
+2026-01-11T00:53:12.014904-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:53:12.086338-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:53:48.699202-05:00 alienstallion dbus-daemon[688143]: [system] Failed to activate service 'org.freedesktop.login1': timed out (service_start_timeout=25000ms)
+2026-01-11T00:53:50.984613-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:54:08.266684-05:00 alienstallion sudo:   mrb937 : TTY=pts/12 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/systemctl status chrome-remote-desktop@mrb937.service
+2026-01-11T00:54:08.267339-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:54:12.339646-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/pkill -9 -f 'grep -r'
+2026-01-11T00:54:12.340270-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:55:01.604096-05:00 alienstallion CRON[774128]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T00:55:01.606179-05:00 alienstallion CRON[774128]: pam_unix(cron:session): session closed for user root
+2026-01-11T00:56:11.837059-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/sbin/exportfs -v
+2026-01-11T00:56:11.837556-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:56:11.869224-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:56:11.875973-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/nmap -sn 192.168.1.0/24
+2026-01-11T00:56:11.876574-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:56:14.081968-05:00 alienstallion sudo:   mrb937 : TTY=pts/21 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/ssh -o ConnectTimeout=5 -o StrictHostKeyChecking=no root@192.168.1.51 'ps -aux | grep -E \'pip|playwright\''
+2026-01-11T00:56:14.082510-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:56:16.316390-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:56:16.556177-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/ls -la /mnt/pxe/nfs-root/usr/local/bin/playwright
+2026-01-11T00:56:16.556706-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:56:16.558647-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:56:16.564761-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/du -sh /mnt/pxe/nfs-root/home/dietpi/.cache/ms-playwright
+2026-01-11T00:56:16.565222-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:56:16.765725-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:57:03.685896-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/ls -la /mnt/pxe/nfs-root/var/lib/dpkg/lock /mnt/pxe/nfs-root/var/lib/dpkg/lock-frontend /mnt/pxe/nfs-root/var/lib/apt/lists/lock
+2026-01-11T00:57:03.686470-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:57:03.688623-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:57:03.695054-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/du -sh /mnt/pxe/nfs-root/usr/local/lib/python3.11/dist-packages/playwright
+2026-01-11T00:57:03.695668-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:57:03.697451-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:57:09.366241-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/rm -f /mnt/pxe/nfs-root/var/lib/dpkg/lock /mnt/pxe/nfs-root/var/lib/dpkg/lock-frontend /mnt/pxe/nfs-root/var/lib/apt/lists/lock
+2026-01-11T00:57:09.366734-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:57:09.368946-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T00:57:12.006867-05:00 alienstallion sudo:   mrb937 : TTY=pts/19 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/ssh -o ConnectTimeout=5 -o StrictHostKeyChecking=no dietpi@192.168.1.51 'tail -n 20 ~/.bash_history'
+2026-01-11T00:57:12.007431-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:58:07.072395-05:00 alienstallion sudo:   mrb937 : TTY=pts/25 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/grep -E /api/|/generate|/chat /var/log/nginx/access.log
+2026-01-11T00:58:07.072905-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T00:58:07.074818-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T01:02:03.213586-05:00 alienstallion sudo:   mrb937 : TTY=pts/23 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/ssh -o StrictlyHostKeyChecking=no mrb937@100.82.85.34 'ps -aux | grep -E \'zgyq|cc.txt\' && ls -la /tmp/cc.txt'
+2026-01-11T01:02:03.214038-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:02:03.218495-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T01:02:06.703160-05:00 alienstallion sudo:   mrb937 : TTY=pts/23 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/ssh -o StrictHostKeyChecking=no mrb937@100.82.85.34 'ps -aux | grep -E \'zgyq|cc.txt\' && ls -la /tmp/cc.txt'
+2026-01-11T01:02:06.703747-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:02:10.588824-05:00 alienstallion sudo:   mrb937 : TTY=pts/25 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/ssh -o StrictHostKeyChecking=no root@192.168.1.51 'ps -aux | grep -E \'zgyq|cc.txt\' && ls -la /tmp/cc.txt'
+2026-01-11T01:02:10.589456-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:02:14.490431-05:00 alienstallion sudo:   mrb937 : TTY=pts/26 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/ssh -o StrictHostKeyChecking=no root@192.168.1.51 'cat /var/log/auth.log | tail -n 50'
+2026-01-11T01:02:14.491005-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:02:18.484993-05:00 alienstallion sudo:   mrb937 : TTY=pts/20 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/ssh -o StrictHostKeyChecking=no mrb937@100.82.85.34 'grep -r \'zgyq\' /var/log/syslog'
+2026-01-11T01:02:18.485580-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:04:39.042781-05:00 alienstallion sudo:   mrb937 : TTY=pts/32 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/grep -aE cc.txt|zgyq|wget|curl|chmod|/tmp/ /var/log/nginx/access.log.1 /var/log/nginx/error.log.1
+2026-01-11T01:04:39.043399-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:04:39.137758-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T01:04:42.780392-05:00 alienstallion sudo:   mrb937 : TTY=pts/32 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/journalctl --since '1 hour ago'
+2026-01-11T01:04:42.781161-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:04:42.809066-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T01:04:46.439963-05:00 alienstallion sudo:   mrb937 : TTY=pts/32 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/ssh -o StrictHostKeyChecking=no mrb937@100.82.85.34 'cat /var/log/nginx/access.log | grep -aE \'zgyq|cc.txt\' | tail -n 20'
+2026-01-11T01:04:46.440520-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:05:01.610227-05:00 alienstallion CRON[787710]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T01:05:01.612530-05:00 alienstallion CRON[787710]: pam_unix(cron:session): session closed for user root
+2026-01-11T01:06:53.915220-05:00 alienstallion sudo:   mrb937 : TTY=pts/34 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/ssh -o StrictHostKeyChecking=no mrb937@100.82.85.34 'cat /var/log/auth.log | grep -a \'Accepted password\' | tail -n 20'
+2026-01-11T01:06:53.915717-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:07:50.890899-05:00 alienstallion sudo:   mrb937 : TTY=pts/36 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/ssh -o StrictHostKeyChecking=no root@192.168.1.51 reboot
+2026-01-11T01:07:50.891347-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:07:58.476667-05:00 alienstallion sudo:   mrb937 : TTY=pts/38 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/ssh -o StrictHostKeyChecking=no root@192.168.1.52 reboot
+2026-01-11T01:07:58.477392-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:09:14.604070-05:00 alienstallion sudo:   mrb937 : TTY=pts/40 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/grep -a -B 5 -A 20 -E cc.txt|zgyq|wget|curl /var/log/nginx/access.log.1
+2026-01-11T01:09:14.604729-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:09:14.612790-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T01:09:14.618810-05:00 alienstallion sudo:   mrb937 : TTY=pts/40 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/journalctl --since '1 hour ago'
+2026-01-11T01:09:14.619369-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:09:16.344458-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T01:15:01.617182-05:00 alienstallion CRON[801277]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T01:15:01.619390-05:00 alienstallion CRON[801277]: pam_unix(cron:session): session closed for user root
+2026-01-11T01:15:10.143335-05:00 alienstallion sudo:   mrb937 : TTY=pts/40 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/cat /etc/environment /etc/passwd
+2026-01-11T01:15:10.144183-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:15:10.146353-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T01:17:49.262888-05:00 alienstallion sudo:   mrb937 : TTY=pts/40 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/cp /etc/nginx/sites-enabled/master-lb /mnt/websites/1776/master-lb.VULNERABLE.bak
+2026-01-11T01:17:49.263386-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:17:49.278361-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T01:17:59.983501-05:00 alienstallion sudo:   mrb937 : TTY=pts/40 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/sed -i 's/default                        "8081";  # Default to dashboard/# Default REMOVED for security/g' /etc/nginx/sites-enabled/master-lb
+2026-01-11T01:17:59.984691-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:18:00.002808-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T01:18:00.010599-05:00 alienstallion sudo:   mrb937 : TTY=pts/40 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/sed -i '/server_name ~^.*\\\\.mrbtechnologies\\\\.com\\$;/a \\    if ($backend_port = "") { return 404; }' /etc/nginx/sites-enabled/master-lb
+2026-01-11T01:18:00.011214-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:18:00.013959-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T01:18:00.020366-05:00 alienstallion sudo:   mrb937 : TTY=pts/40 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/sbin/nginx -t
+2026-01-11T01:18:00.020880-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:18:00.078373-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T01:18:00.085593-05:00 alienstallion sudo:   mrb937 : TTY=pts/40 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/systemctl reload nginx
+2026-01-11T01:18:00.086166-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:18:00.115960-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T01:25:01.623666-05:00 alienstallion CRON[813899]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T01:25:01.625786-05:00 alienstallion CRON[813899]: pam_unix(cron:session): session closed for user root
+2026-01-11T01:35:01.630190-05:00 alienstallion CRON[826897]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T01:35:01.632363-05:00 alienstallion CRON[826897]: pam_unix(cron:session): session closed for user root
+2026-01-11T01:36:00.411191-05:00 alienstallion sudo:   mrb937 : TTY=pts/40 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/ssh -o ConnectTimeout=5 -o StrictHostKeyChecking=no root@192.168.1.52 uptime
+2026-01-11T01:36:00.412006-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:37:33.125834-05:00 alienstallion sudo:   mrb937 : TTY=pts/43 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/wpa_passphrase mrb_outgoing kingkunta
+2026-01-11T01:37:33.126095-05:00 alienstallion sudo:   mrb937 : TTY=pts/43 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/tee /mnt/pxe/nfs-root/etc/wpa_supplicant/wpa_supplicant.conf
+2026-01-11T01:37:33.126349-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:37:33.126673-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:37:33.192548-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T01:37:33.205734-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T01:37:37.421607-05:00 alienstallion sudo:   mrb937 : TTY=pts/43 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/sed -i '1i ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev\\nupdate_config=1\\ncountry=US' /mnt/pxe/nfs-root/etc/wpa_supplicant/wpa_supplicant.conf
+2026-01-11T01:37:37.422142-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:37:37.458272-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T01:37:42.006668-05:00 alienstallion sudo:   mrb937 : TTY=pts/43 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/sed -i '1i ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev\\nupdate_config=1\\ncountry=US' /mnt/pxe/nfs-root/etc/wpa_supplicant/wpa_supplicant.conf
+2026-01-11T01:37:42.007155-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:37:42.010714-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T01:37:42.017149-05:00 alienstallion sudo:   mrb937 : TTY=pts/43 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/cat /mnt/pxe/nfs-root/etc/wpa_supplicant/wpa_supplicant.conf
+2026-01-11T01:37:42.017910-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:37:42.019887-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T01:37:45.945240-05:00 alienstallion sudo:   mrb937 : TTY=pts/43 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/sed -i 1,3d /mnt/pxe/nfs-root/etc/wpa_supplicant/wpa_supplicant.conf
+2026-01-11T01:37:45.945908-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:37:45.965302-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T01:37:45.971909-05:00 alienstallion sudo:   mrb937 : TTY=pts/43 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/cat /mnt/pxe/nfs-root/etc/wpa_supplicant/wpa_supplicant.conf
+2026-01-11T01:37:45.972664-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:37:45.974596-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T01:39:14.520352-05:00 alienstallion sudo:   mrb937 : TTY=pts/45 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/ssh -o StrictHostKeyChecking=no root@192.168.1.51 'ip addr show wlan0'
+2026-01-11T01:39:14.520873-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:40:18.343742-05:00 alienstallion sudo:   mrb937 : TTY=pts/43 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/journalctl -u dnsmasq -f
+2026-01-11T01:40:18.344360-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:45:01.636597-05:00 alienstallion CRON[840105]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T01:45:01.638840-05:00 alienstallion CRON[840105]: pam_unix(cron:session): session closed for user root
+2026-01-11T01:47:57.775807-05:00 alienstallion kscreenlocker_greet: pam_unix(kde:auth): authentication failure; logname= uid=1000 euid=1000 tty= ruser= rhost=  user=mrb937
+2026-01-11T01:49:04.403812-05:00 alienstallion sudo:   mrb937 : TTY=pts/47 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/journalctl -u dnsmasq -f
+2026-01-11T01:49:04.404681-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:49:08.420687-05:00 alienstallion sudo:   mrb937 : TTY=pts/49 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/ssh -o StrictHostKeyChecking=no mrb937@100.82.85.34 'cat /var/log/auth.log | grep -a \'Accepted\' | tail -n 20'
+2026-01-11T01:49:08.421207-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:49:12.434108-05:00 alienstallion sudo:   mrb937 : TTY=pts/51 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/ssh -o StrictHostKeyChecking=no root@192.168.1.51 'ip addr show wlan0'
+2026-01-11T01:49:12.434710-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:49:26.707798-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T01:49:30.251996-05:00 alienstallion sudo:   mrb937 : TTY=pts/51 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/ssh -o StrictHostKeyChecking=no root@192.168.1.52 'cat /var/log/syslog | grep -i wifi | tail -n 20'
+2026-01-11T01:49:30.252534-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:49:33.363530-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T01:54:03.700645-05:00 alienstallion sudo:   mrb937 : TTY=pts/51 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/journalctl -u dnsmasq -n 20 --no-pager
+2026-01-11T01:54:03.701260-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:54:03.715502-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T01:54:39.089057-05:00 alienstallion sudo:   mrb937 : TTY=pts/51 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/journalctl -u dnsmasq --since '5 minutes ago'
+2026-01-11T01:54:39.089818-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:54:39.105952-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T01:55:01.642999-05:00 alienstallion CRON[853368]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T01:55:01.645030-05:00 alienstallion CRON[853368]: pam_unix(cron:session): session closed for user root
+2026-01-11T01:55:50.832468-05:00 alienstallion sudo:   mrb937 : TTY=pts/51 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/ssh -o StrictHostKeyChecking=no root@192.168.1.52 'rpi-eeprom-config --edit'
+2026-01-11T01:55:50.832987-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:55:53.907573-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T01:57:14.751826-05:00 alienstallion sudo:   mrb937 : TTY=pts/51 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/nmap -sn 192.168.1.100-110
+2026-01-11T01:57:14.752420-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T01:57:16.053480-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T01:57:21.803131-05:00 alienstallion sudo:   mrb937 : TTY=pts/51 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/ssh -o StrictHostKeyChecking=no root@192.168.1.102 uptime
+2026-01-11T01:57:21.803693-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T02:03:39.698815-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/journalctl -u dnsmasq -n 50 --no-pager
+2026-01-11T02:03:39.699370-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T02:03:39.716226-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T02:04:16.382025-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/nmap -sn 192.168.1.50-60
+2026-01-11T02:04:16.382640-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T02:04:17.708441-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T02:04:24.346485-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/journalctl -u dnsmasq -n 50 --no-pager
+2026-01-11T02:04:24.347066-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T02:04:24.364903-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T02:05:01.649311-05:00 alienstallion CRON[866907]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T02:05:01.651535-05:00 alienstallion CRON[866907]: pam_unix(cron:session): session closed for user root
+2026-01-11T02:10:21.219819-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/journalctl -u dnsmasq -n 50 --no-pager
+2026-01-11T02:10:21.220433-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T02:10:21.238949-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T02:10:24.558049-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/journalctl -u dnsmasq -n 100 --no-pager
+2026-01-11T02:10:24.558689-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T02:10:24.583424-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T02:12:24.692182-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/nmap -sn 192.168.1.100-110
+2026-01-11T02:12:24.692696-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T02:12:26.062108-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T02:15:01.656037-05:00 alienstallion CRON[879509]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T02:15:01.658591-05:00 alienstallion CRON[879509]: pam_unix(cron:session): session closed for user root
+2026-01-11T02:15:53.322629-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/journalctl -u dnsmasq -n 50 --no-pager
+2026-01-11T02:15:53.323234-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T02:15:53.340038-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T02:15:57.398611-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/journalctl -u dnsmasq -n 200 --no-pager
+2026-01-11T02:15:57.399171-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T02:15:57.429637-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T02:18:07.802039-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/nmap -sn 192.168.1.50-55
+2026-01-11T02:18:07.802663-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T02:18:09.097278-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T02:18:16.797780-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/nmap -sn 192.168.1.53
+2026-01-11T02:18:16.798393-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T02:18:18.261664-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T02:18:26.615182-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/sbin/ip neigh flush all
+2026-01-11T02:18:26.615677-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T02:18:26.692412-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T02:18:26.699327-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/nmap -sn 192.168.1.50-55
+2026-01-11T02:18:26.699826-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T02:18:27.995865-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T02:18:46.315757-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/nmap -sn 192.168.1.100
+2026-01-11T02:18:46.316305-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T02:18:46.407036-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T02:21:29.453315-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/journalctl -u dnsmasq -n 50 --no-pager
+2026-01-11T02:21:29.453831-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T02:21:29.472792-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T02:21:32.582154-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/journalctl -u dnsmasq -n 100 --no-pager
+2026-01-11T02:21:32.582719-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T02:21:32.604729-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T02:22:21.240357-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/journalctl -u dnsmasq -n 50 --no-pager
+2026-01-11T02:22:21.241019-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T02:22:21.257228-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T02:22:24.566746-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/journalctl -u dnsmasq -n 100 --no-pager
+2026-01-11T02:22:24.567252-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T02:22:24.592478-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T02:23:10.234269-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/journalctl -u dnsmasq -n 50 --no-pager
+2026-01-11T02:23:10.234835-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T02:23:10.252388-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T02:23:13.871066-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/journalctl -u dnsmasq -n 100 --no-pager
+2026-01-11T02:23:13.871613-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T02:23:13.894989-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T02:23:19.791135-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/journalctl -u dnsmasq -n 50 --no-pager
+2026-01-11T02:23:19.791879-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T02:23:19.815224-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T02:24:04.023239-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/journalctl -u dnsmasq -n 50 --no-pager
+2026-01-11T02:24:04.023884-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T02:24:04.043007-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T02:25:01.663010-05:00 alienstallion CRON[892466]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T02:25:01.665047-05:00 alienstallion CRON[892466]: pam_unix(cron:session): session closed for user root
+2026-01-11T02:27:57.392703-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T02:28:01.565124-05:00 alienstallion sudo:   mrb937 : TTY=pts/43 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/ssh -o StrictHostKeyChecking=no root@192.168.1.51 'systemctl is-active mrb_worker.service'
+2026-01-11T02:28:01.565881-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T02:28:55.269214-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/redis-cli keys worker:*:threads
+2026-01-11T02:28:55.269857-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T02:28:55.452753-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T02:29:17.579744-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/sed -i 's/HOSTNAME = socket.gethostname().lower().split(\'\\.\')\\[0\\]/HOSTNAME = os.getenv("WORKER_HOSTNAME", socket.gethostname().lower().split(\'\\.\')\\[0\\])/' /mnt/pxe/nfs-root/opt/scraper-worker/universal_worker.py
+2026-01-11T02:29:17.580420-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T02:29:17.596037-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T02:29:33.038463-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/tee /mnt/pxe/nfs-root/opt/scraper-worker/start_worker.sh
+2026-01-11T02:29:33.038922-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T02:29:33.077769-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T02:29:50.162142-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/redis-cli keys worker:*:threads
+2026-01-11T02:29:50.162791-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T02:29:50.168767-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T02:30:17.377409-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/redis-cli keys worker:*
+2026-01-11T02:30:17.378001-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T02:30:17.382657-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T02:35:01.669110-05:00 alienstallion CRON[905162]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T02:35:01.671106-05:00 alienstallion CRON[905162]: pam_unix(cron:session): session closed for user root
+2026-01-11T02:41:32.122080-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/kill 365672 376263 376997 453535 464798 559091 562143 562544 590827 687889
+2026-01-11T02:41:32.122649-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T02:41:32.124408-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T02:41:36.636871-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/kill
+2026-01-11T02:41:36.637495-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T02:41:36.639399-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T02:42:33.492406-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/netstat -tulpn
+2026-01-11T02:42:33.492893-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T02:42:33.559452-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T02:45:01.675285-05:00 alienstallion CRON[917904]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T02:45:01.677548-05:00 alienstallion CRON[917904]: pam_unix(cron:session): session closed for user root
+2026-01-11T02:51:15.360576-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/kill
+2026-01-11T02:51:15.361055-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T02:51:15.362845-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T02:55:01.682053-05:00 alienstallion CRON[930384]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T02:55:01.684151-05:00 alienstallion CRON[930384]: pam_unix(cron:session): session closed for user root
+2026-01-11T02:59:07.714675-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/netstat -tulpn
+2026-01-11T02:59:07.715356-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T02:59:07.780380-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T02:59:28.132553-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/journalctl -u dashboard.service -n 50 --no-pager
+2026-01-11T02:59:28.133304-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T02:59:31.714084-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T03:00:48.802215-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/netstat -tulpn
+2026-01-11T03:00:48.802779-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T03:00:48.857334-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T03:01:30.053939-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/mkdir -p /mnt/websites/dashboard
+2026-01-11T03:01:30.054484-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T03:01:30.063298-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T03:01:30.069868-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/unzip -o /mnt/websites/aura-home-network-dashboard.zip -d /mnt/websites/dashboard
+2026-01-11T03:01:30.070447-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T03:01:30.361148-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T03:01:30.367986-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/chown -R mrb937:mrb937 /mnt/websites/dashboard
+2026-01-11T03:01:30.368514-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T03:01:30.453991-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T03:02:53.474411-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/tee /mnt/websites/dashboard/package.json
+2026-01-11T03:02:53.474955-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T03:02:53.498528-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T03:02:58.439549-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/tee /mnt/websites/dashboard/vite.config.ts
+2026-01-11T03:02:58.440280-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T03:02:58.463820-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T03:03:04.372947-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/tee /mnt/websites/dashboard/tsconfig.json
+2026-01-11T03:03:04.373532-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T03:03:04.397959-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T03:03:22.589397-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/tee /mnt/websites/dashboard/app.py
+2026-01-11T03:03:22.590099-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T03:03:22.614181-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T03:03:26.622413-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/tee /mnt/websites/dashboard/requirements.txt
+2026-01-11T03:03:26.622847-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T03:03:26.633693-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T03:05:01.688392-05:00 alienstallion CRON[944092]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T03:05:01.690544-05:00 alienstallion CRON[944092]: pam_unix(cron:session): session closed for user root
+2026-01-11T03:07:44.733866-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/systemctl restart dashboard.service
+2026-01-11T03:07:44.734508-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T03:07:44.762264-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T03:07:44.769492-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/systemctl status dashboard.service --no-pager
+2026-01-11T03:07:44.770134-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T03:07:44.784765-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T03:07:53.345866-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/netstat -tulpn
+2026-01-11T03:07:53.346435-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T03:07:53.401185-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T03:10:01.694049-05:00 alienstallion CRON[952155]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T03:10:01.695614-05:00 alienstallion CRON[952155]: pam_unix(cron:session): session closed for user root
+2026-01-11T03:12:09.544389-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/netstat -tulpn
+2026-01-11T03:12:09.545050-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T03:12:09.621374-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T03:12:13.008631-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/netstat -tulpn
+2026-01-11T03:12:13.009286-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T03:12:13.067476-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T03:12:16.442888-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/netstat -tulpn
+2026-01-11T03:12:16.443547-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T03:12:16.502943-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T03:12:19.865110-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/netstat -tulpn
+2026-01-11T03:12:19.865632-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T03:12:19.923097-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T03:12:23.292906-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/netstat -tulpn
+2026-01-11T03:12:23.293439-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T03:12:23.355681-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T03:15:01.699714-05:00 alienstallion CRON[958762]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T03:15:01.701709-05:00 alienstallion CRON[958762]: pam_unix(cron:session): session closed for user root
+2026-01-11T03:25:01.706124-05:00 alienstallion CRON[970960]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T03:25:01.708365-05:00 alienstallion CRON[970960]: pam_unix(cron:session): session closed for user root
+2026-01-11T03:30:01.712126-05:00 alienstallion CRON[977059]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T03:30:01.713718-05:00 alienstallion CRON[977059]: pam_unix(cron:session): session closed for user root
+2026-01-11T03:35:01.717639-05:00 alienstallion CRON[983374]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T03:35:01.719580-05:00 alienstallion CRON[983374]: pam_unix(cron:session): session closed for user root
+2026-01-11T03:36:43.818253-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/systemctl status dashboard.service --no-pager
+2026-01-11T03:36:43.818755-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T03:36:43.833230-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T03:36:53.570342-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/tail -n 20 /var/log/nginx/error.log
+2026-01-11T03:36:53.571007-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T03:36:53.572756-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T03:37:12.266761-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/tail -n 20 /var/log/nginx/access.log
+2026-01-11T03:37:12.267355-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T03:37:12.269679-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T03:44:23.078609-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/sbin/nginx -T
+2026-01-11T03:44:23.079209-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T03:44:23.086975-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T03:45:01.724177-05:00 alienstallion CRON[995992]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T03:45:01.726273-05:00 alienstallion CRON[995992]: pam_unix(cron:session): session closed for user root
+2026-01-11T03:55:01.730958-05:00 alienstallion CRON[1008409]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T03:55:01.733186-05:00 alienstallion CRON[1008409]: pam_unix(cron:session): session closed for user root
+2026-01-11T04:05:01.737774-05:00 alienstallion CRON[1020669]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T04:05:01.740023-05:00 alienstallion CRON[1020669]: pam_unix(cron:session): session closed for user root
+2026-01-11T04:15:01.744208-05:00 alienstallion CRON[1032786]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T04:15:01.746375-05:00 alienstallion CRON[1032786]: pam_unix(cron:session): session closed for user root
+2026-01-11T04:25:01.750553-05:00 alienstallion CRON[1044919]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T04:25:01.752653-05:00 alienstallion CRON[1044919]: pam_unix(cron:session): session closed for user root
+2026-01-11T04:35:01.756993-05:00 alienstallion CRON[1057106]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T04:35:01.759240-05:00 alienstallion CRON[1057106]: pam_unix(cron:session): session closed for user root
+2026-01-11T04:39:48.424500-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/rm /etc/nginx/sites-enabled/scraper
+2026-01-11T04:39:48.425171-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T04:39:48.427640-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T04:40:14.500872-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/tee /etc/nginx/sites-enabled/master-lb
+2026-01-11T04:40:14.501446-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T04:40:14.503852-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T04:40:25.687818-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/sbin/nginx -t
+2026-01-11T04:40:25.688412-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T04:40:25.695592-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T04:40:25.703268-05:00 alienstallion sudo:   mrb937 : TTY=pts/53 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/systemctl reload nginx
+2026-01-11T04:40:25.703915-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-01-11T04:40:25.728290-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T04:45:01.763510-05:00 alienstallion CRON[1069760]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T04:45:01.765668-05:00 alienstallion CRON[1069760]: pam_unix(cron:session): session closed for user root
+2026-01-11T04:55:01.769835-05:00 alienstallion CRON[1081898]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T04:55:01.772376-05:00 alienstallion CRON[1081898]: pam_unix(cron:session): session closed for user root
+2026-01-11T05:05:01.777026-05:00 alienstallion CRON[1104942]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T05:05:01.778911-05:00 alienstallion CRON[1104942]: pam_unix(cron:session): session closed for user root
+2026-01-11T05:07:33.768467-05:00 alienstallion dbus-daemon[688143]: [system] Failed to activate service 'org.freedesktop.login1': timed out (service_start_timeout=25000ms)
+2026-01-11T05:09:40.830652-05:00 alienstallion sudo:   mrb937 : TTY=pts/18 ; PWD=/home/mrb937 ; USER=root ; COMMAND=/usr/sbin/reboot
+2026-01-11T05:09:40.831221-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T05:10:05.837730-05:00 alienstallion dbus-daemon[688143]: [system] Failed to activate service 'org.freedesktop.login1': timed out (service_start_timeout=25000ms)
+2026-01-11T05:10:13.309008-05:00 alienstallion sshd[701847]: Received disconnect from 192.168.1.31 port 62850:11: Normal Shutdown
+2026-01-11T05:10:13.309146-05:00 alienstallion sshd[701847]: Disconnected from user mrb937 192.168.1.31 port 62850
+2026-01-11T05:10:13.309891-05:00 alienstallion sshd[701578]: pam_unix(sshd:session): session closed for user mrb937
+2026-01-11T05:10:30.840445-05:00 alienstallion dbus-daemon[688143]: [system] Failed to activate service 'org.freedesktop.login1': timed out (service_start_timeout=25000ms)
+2026-01-11T05:10:30.857608-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T05:10:30.857821-05:00 alienstallion sshd[493839]: pam_unix(sshd:session): session closed for user mrb937
+2026-01-11T05:10:30.882419-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T05:13:17.670819-05:00 alienstallion polkitd[1851]: Loading rules from directory /etc/polkit-1/rules.d
+2026-01-11T05:13:17.751276-05:00 alienstallion polkitd[1851]: Loading rules from directory /usr/share/polkit-1/rules.d
+2026-01-11T05:13:27.215773-05:00 alienstallion polkitd[1851]: Finished loading, compiling and executing 22 rules
+2026-01-11T05:13:27.216282-05:00 alienstallion polkitd[1851]: Acquired the name org.freedesktop.PolicyKit1 on the system bus
+2026-01-11T05:13:27.218454-05:00 alienstallion (-desktop): pam_unix(chrome-remote-desktop:session): session opened for user mrb937(uid=1000) by (uid=0)
+2026-01-11T05:13:27.219338-05:00 alienstallion systemd-logind[1879]: New session c1 of user mrb937.
+2026-01-11T05:13:29.705930-05:00 alienstallion (systemd): pam_unix(systemd-user:session): session opened for user mrb937(uid=1000) by mrb937(uid=0)
+2026-01-11T05:15:09.868258-05:00 alienstallion gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session opened for user gdm(uid=135) by (uid=0)
+2026-01-11T05:15:09.870248-05:00 alienstallion (systemd): pam_unix(systemd-user:session): session opened for user gdm(uid=135) by gdm(uid=0)
+2026-01-11T05:15:09.880154-05:00 alienstallion systemd-logind[1879]: New session c2 of user gdm.
+2026-01-11T05:15:09.911195-05:00 alienstallion polkitd[1851]: Registered Authentication Agent for unix-session:c1 (system bus name :1.60 [/usr/lib/x86_64-linux-gnu/libexec/polkit-kde-authentication-agent-1], object path /org/kde/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+2026-01-11T05:15:09.919370-05:00 alienstallion CRON[5850]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T05:15:09.919603-05:00 alienstallion CRON[5850]: pam_unix(cron:session): session closed for user root
+2026-01-11T05:17:28.504360-05:00 alienstallion sshd[8705]: Server listening on 0.0.0.0 port 22.
+2026-01-11T05:17:28.504475-05:00 alienstallion sshd[8705]: Server listening on :: port 22.
+2026-01-11T05:17:28.801183-05:00 alienstallion sshd[8706]: Accepted password for mrb937 from 192.168.1.31 port 53106 ssh2
+2026-01-11T05:17:28.802510-05:00 alienstallion sshd[8706]: pam_unix(sshd:session): session opened for user mrb937(uid=1000) by mrb937(uid=0)
+2026-01-11T05:17:28.805036-05:00 alienstallion systemd-logind[1879]: New session 4 of user mrb937.
+2026-01-11T05:19:56.197515-05:00 alienstallion PackageKit: uid 1000 is trying to obtain org.freedesktop.packagekit.system-sources-refresh auth (only_trusted:0)
+2026-01-11T05:19:56.199989-05:00 alienstallion PackageKit: uid 1000 failed to obtain auth
+2026-01-11T05:25:01.271031-05:00 alienstallion CRON[21552]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T05:25:01.329367-05:00 alienstallion CRON[21552]: pam_unix(cron:session): session closed for user root
+2026-01-11T05:29:46.056477-05:00 alienstallion sudo:   mrb937 : TTY=pts/6 ; PWD=/mnt/websites/ezafterdark ; USER=root ; COMMAND=/usr/bin/systemctl restart ezafterdark.service lumina-worker.service lumina.service
+2026-01-11T05:29:46.057048-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T05:29:46.151658-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T05:35:01.334217-05:00 alienstallion CRON[34469]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T05:35:01.336176-05:00 alienstallion CRON[34469]: pam_unix(cron:session): session closed for user root
+2026-01-11T05:38:12.950112-05:00 alienstallion sudo:   mrb937 : TTY=pts/6 ; PWD=/mnt/websites/Firstborn ; USER=root ; COMMAND=/usr/bin/systemctl start gpu-agent-local
+2026-01-11T05:38:12.950813-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T05:38:12.968894-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T05:39:30.233940-05:00 alienstallion sudo:   mrb937 : TTY=pts/6 ; PWD=/mnt/websites/Firstborn ; USER=root ; COMMAND=/usr/bin/systemctl stop gpu-agent-local
+2026-01-11T05:39:30.234483-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T05:39:30.382765-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T05:43:20.114374-05:00 alienstallion sudo:   mrb937 : TTY=pts/6 ; PWD=/mnt/websites/Firstborn ; USER=root ; COMMAND=/usr/bin/systemctl start gpu-agent-local
+2026-01-11T05:43:20.114956-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T05:43:20.138482-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T05:45:01.360024-05:00 alienstallion CRON[91401]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T05:45:01.362254-05:00 alienstallion CRON[91401]: pam_unix(cron:session): session closed for user root
+2026-01-11T05:49:40.774691-05:00 alienstallion sudo:   mrb937 : TTY=pts/6 ; PWD=/mnt/websites/Firstborn ; USER=root ; COMMAND=/usr/bin/systemctl restart gpu-agent-local
+2026-01-11T05:49:40.775212-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T05:49:40.972447-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T05:55:01.366701-05:00 alienstallion CRON[1640330]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T05:55:01.368741-05:00 alienstallion CRON[1640330]: pam_unix(cron:session): session closed for user root
+2026-01-11T05:57:44.379595-05:00 alienstallion sudo:   mrb937 : TTY=pts/6 ; PWD=/mnt/websites/Firstborn ; USER=root ; COMMAND=/usr/bin/systemctl restart gpu-agent-local
+2026-01-11T05:57:44.381288-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T05:57:44.576505-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T06:00:01.372773-05:00 alienstallion CRON[2503955]: pam_unix(cron:session): session opened for user mrb937(uid=1000) by mrb937(uid=0)
+2026-01-11T06:00:26.776981-05:00 alienstallion sudo:   mrb937 : TTY=pts/6 ; PWD=/mnt/websites/Firstborn ; USER=root ; COMMAND=/usr/bin/systemctl restart gpu-agent-local
+2026-01-11T06:00:26.777435-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:00:26.906294-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T06:05:01.373029-05:00 alienstallion CRON[3712322]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T06:05:01.375148-05:00 alienstallion CRON[3712322]: pam_unix(cron:session): session closed for user root
+2026-01-11T06:15:01.380378-05:00 alienstallion CRON[2766965]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T06:15:01.382770-05:00 alienstallion CRON[2766965]: pam_unix(cron:session): session closed for user root
+2026-01-11T06:25:01.387538-05:00 alienstallion CRON[3191861]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T06:25:01.389875-05:00 alienstallion CRON[3191861]: pam_unix(cron:session): session closed for user root
+2026-01-11T06:29:15.042771-05:00 alienstallion CRON[2503955]: pam_unix(cron:session): session closed for user mrb937
+2026-01-11T06:29:19.401943-05:00 alienstallion sudo:   mrb937 : TTY=pts/11 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/chmod 755 /usr/bin/chattr /bin/chattr
+2026-01-11T06:29:19.403663-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:29:19.409846-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T06:29:19.420873-05:00 alienstallion sudo:   mrb937 : TTY=pts/11 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/chattr -ia /tmp/cc.txt /tmp/javae /home/mrb937/.ssh/authorized_keys
+2026-01-11T06:29:19.421718-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:29:19.425533-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T06:29:34.593336-05:00 alienstallion sudo:   mrb937 : TTY=pts/11 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/chattr -R -ia /tmp/.ice-unix/
+2026-01-11T06:29:34.593969-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:29:35.158953-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T06:29:35.165078-05:00 alienstallion sudo:   mrb937 : TTY=pts/11 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/rm -rf /tmp/.ice-unix/...
+2026-01-11T06:29:35.165516-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:29:35.661409-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T06:29:35.671434-05:00 alienstallion sudo:   mrb937 : TTY=pts/11 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/rm -rf /tmp/.ice-unix/
+2026-01-11T06:29:35.671986-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:29:35.673473-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T06:29:53.215149-05:00 alienstallion sudo:   mrb937 : TTY=pts/11 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/cat /root/.ssh/authorized_keys
+2026-01-11T06:29:53.215558-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:29:53.328701-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T06:30:01.046863-05:00 alienstallion CRON[1381675]: pam_unix(cron:session): session opened for user mrb937(uid=1000) by mrb937(uid=0)
+2026-01-11T06:30:27.758798-05:00 alienstallion sudo:   mrb937 : TTY=pts/11 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/kill -9 1378353 1381676 1381677
+2026-01-11T06:30:27.759324-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:30:27.761009-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T06:30:27.761205-05:00 alienstallion CRON[1381675]: pam_unix(cron:session): session closed for user mrb937
+2026-01-11T06:30:27.768187-05:00 alienstallion sudo:   mrb937 : TTY=pts/11 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/pkill -9 -f cc.txt
+2026-01-11T06:30:27.768766-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:30:27.812107-05:00 alienstallion sudo:   mrb937 : TTY=pts/11 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/pkill -9 -f javae
+2026-01-11T06:30:27.812739-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:30:31.534709-05:00 alienstallion sudo:   mrb937 : TTY=pts/11 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/chattr -ia /tmp/cc.txt /tmp/.cc.txt /tmp/javae /tmp/kdevtmpfsi
+2026-01-11T06:30:31.535231-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:30:31.536836-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T06:30:31.543555-05:00 alienstallion sudo:   mrb937 : TTY=pts/11 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/rm -f /tmp/cc.txt /tmp/.cc.txt /tmp/javae /tmp/kdevtmpfsi
+2026-01-11T06:30:31.544179-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:30:31.547300-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T06:30:31.553783-05:00 alienstallion sudo:   mrb937 : TTY=pts/11 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/touch /tmp/cc.txt /tmp/.cc.txt /tmp/javae /tmp/kdevtmpfsi
+2026-01-11T06:30:31.554196-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:30:31.610029-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T06:30:31.616389-05:00 alienstallion sudo:   mrb937 : TTY=pts/11 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/chattr +ia /tmp/cc.txt /tmp/.cc.txt /tmp/javae /tmp/kdevtmpfsi
+2026-01-11T06:30:31.616787-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:30:31.618694-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T06:30:45.882558-05:00 alienstallion sudo:   mrb937 : TTY=pts/11 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/kill -9 1381085 1381614 1402997 1418914 1418915
+2026-01-11T06:30:45.883066-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:30:45.884884-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T06:30:45.894476-05:00 alienstallion sudo:   mrb937 : TTY=pts/11 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/pkill -9 -f cr.sh
+2026-01-11T06:30:45.895088-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:30:45.985015-05:00 alienstallion sudo:   mrb937 : TTY=pts/11 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/pkill -9 -f 38.150.0.136
+2026-01-11T06:30:45.992744-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:30:45.998065-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T06:34:22.294318-05:00 alienstallion polkitd[1851]: Unregistered Authentication Agent for unix-session:c1 (system bus name :1.60, object path /org/kde/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8) (disconnected from bus)
+2026-01-11T06:35:01.765817-05:00 alienstallion CRON[1435642]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T06:35:01.768002-05:00 alienstallion CRON[1435642]: pam_unix(cron:session): session closed for user root
+2026-01-11T06:38:37.906346-05:00 alienstallion sudo:   mrb937 : TTY=pts/3 ; PWD=/home/mrb937 ; USER=root ; COMMAND=/usr/sbin/reboot
+2026-01-11T06:38:37.906969-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:38:37.910357-05:00 alienstallion systemd-logind[1879]: The system will reboot now!
+2026-01-11T06:38:37.942944-05:00 alienstallion systemd-logind[1879]: System is rebooting.
+2026-01-11T06:38:37.949110-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T06:38:37.957065-05:00 alienstallion sshd[8706]: pam_unix(sshd:session): session closed for user mrb937
+2026-01-11T06:38:38.146067-05:00 alienstallion gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session closed for user gdm
+2026-01-11T06:38:38.163004-05:00 alienstallion sshd[8705]: Received signal 15; terminating.
+2026-01-11T06:39:41.565237-05:00 alienstallion systemd-logind[1884]: New seat seat0.
+2026-01-11T06:39:49.551132-05:00 alienstallion polkitd[1856]: Loading rules from directory /etc/polkit-1/rules.d
+2026-01-11T06:39:50.049641-05:00 alienstallion polkitd[1856]: Loading rules from directory /usr/share/polkit-1/rules.d
+2026-01-11T06:40:01.483448-05:00 alienstallion sshd[2299]: Server listening on 0.0.0.0 port 22.
+2026-01-11T06:40:01.483558-05:00 alienstallion sshd[2299]: Server listening on :: port 22.
+2026-01-11T06:40:01.484073-05:00 alienstallion polkitd[1856]: Finished loading, compiling and executing 22 rules
+2026-01-11T06:40:01.484280-05:00 alienstallion polkitd[1856]: Acquired the name org.freedesktop.PolicyKit1 on the system bus
+2026-01-11T06:40:01.485925-05:00 alienstallion (-desktop): pam_unix(chrome-remote-desktop:session): session opened for user mrb937(uid=1000) by (uid=0)
+2026-01-11T06:40:01.485997-05:00 alienstallion sshd[2302]: Failed password for mrb937 from 192.168.1.31 port 61175 ssh2
+2026-01-11T06:40:01.486123-05:00 alienstallion sshd[2302]: fatal: Access denied for user mrb937 by PAM account configuration [preauth]
+2026-01-11T06:40:01.486940-05:00 alienstallion systemd-logind[1884]: New session c1 of user mrb937.
+2026-01-11T06:40:02.547931-05:00 alienstallion (systemd): pam_unix(systemd-user:session): session opened for user mrb937(uid=1000) by mrb937(uid=0)
+2026-01-11T06:40:52.436720-05:00 alienstallion gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session opened for user gdm(uid=135) by (uid=0)
+2026-01-11T06:40:52.437419-05:00 alienstallion (systemd): pam_unix(systemd-user:session): session opened for user gdm(uid=135) by gdm(uid=0)
+2026-01-11T06:40:52.442551-05:00 alienstallion systemd-logind[1884]: New session c2 of user gdm.
+2026-01-11T06:41:18.362958-05:00 alienstallion polkitd[1856]: Registered Authentication Agent for unix-session:c1 (system bus name :1.75 [/usr/lib/x86_64-linux-gnu/libexec/polkit-kde-authentication-agent-1], object path /org/kde/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+2026-01-11T06:44:57.622750-05:00 alienstallion sudo:   mrb937 : TTY=pts/4 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/pkill -9 -f cc.txt
+2026-01-11T06:44:57.623207-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:45:01.343101-05:00 alienstallion CRON[12980]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T06:45:01.365108-05:00 alienstallion CRON[12980]: pam_unix(cron:session): session closed for user root
+2026-01-11T06:45:02.670237-05:00 alienstallion sudo:   mrb937 : TTY=pts/4 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/chattr -ia /tmp/cc.txt /tmp/.cc.txt /tmp/javae /tmp/kdevtmpfsi /tmp/svcupdate /tmp/svcguard /etc/cc.txt /etc/javae
+2026-01-11T06:45:02.670727-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:45:02.672570-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T06:45:02.679901-05:00 alienstallion sudo:   mrb937 : TTY=pts/4 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/rm -rf /tmp/cc.txt /tmp/.cc.txt /tmp/javae /tmp/kdevtmpfsi /tmp/svcupdate /tmp/svcguard /etc/cc.txt /etc/javae /tmp/.ice-unix/...
+2026-01-11T06:45:02.680459-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:45:02.682602-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T06:45:10.360866-05:00 alienstallion sudo:   mrb937 : TTY=pts/4 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/grep 'ssh-rsa AAAAB3NzaC1yc' /root/.ssh/authorized_keys
+2026-01-11T06:45:10.361325-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:45:10.419202-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T06:46:22.161280-05:00 alienstallion PackageKit: uid 1000 is trying to obtain org.freedesktop.packagekit.system-sources-refresh auth (only_trusted:0)
+2026-01-11T06:46:22.163590-05:00 alienstallion PackageKit: uid 1000 failed to obtain auth
+2026-01-11T06:49:47.522191-05:00 alienstallion sudo:   mrb937 : TTY=pts/2 ; PWD=/home/mrb937 ; USER=root ; COMMAND=/usr/bin/apt upgrade
+2026-01-11T06:49:47.522766-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:50:01.497321-05:00 alienstallion polkitd[1856]: Reloading rules
+2026-01-11T06:50:01.497588-05:00 alienstallion polkitd[1856]: Collecting garbage unconditionally...
+2026-01-11T06:50:01.497640-05:00 alienstallion polkitd[1856]: Loading rules from directory /etc/polkit-1/rules.d
+2026-01-11T06:50:01.497670-05:00 alienstallion polkitd[1856]: Loading rules from directory /usr/share/polkit-1/rules.d
+2026-01-11T06:50:01.499879-05:00 alienstallion polkitd[1856]: Finished loading, compiling and executing 22 rules
+2026-01-11T06:50:01.499909-05:00 alienstallion polkitd[1856]: Reloading rules
+2026-01-11T06:50:01.499928-05:00 alienstallion polkitd[1856]: Collecting garbage unconditionally...
+2026-01-11T06:50:01.499946-05:00 alienstallion polkitd[1856]: Loading rules from directory /etc/polkit-1/rules.d
+2026-01-11T06:50:01.499963-05:00 alienstallion polkitd[1856]: Loading rules from directory /usr/share/polkit-1/rules.d
+2026-01-11T06:50:01.502089-05:00 alienstallion polkitd[1856]: Finished loading, compiling and executing 22 rules
+2026-01-11T06:50:47.378524-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T06:51:31.637679-05:00 alienstallion sudo:   mrb937 : TTY=pts/2 ; PWD=/home/mrb937 ; USER=root ; COMMAND=/usr/bin/apt install auditd
+2026-01-11T06:51:31.638125-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:51:33.733469-05:00 alienstallion sudo:   mrb937 : TTY=pts/4 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/sed -i 's/access_log off;/access_log \\/var\\/log\\/nginx\\/access.log;/' /etc/nginx/sites-enabled/master-lb
+2026-01-11T06:51:33.734076-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:51:33.737143-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T06:51:33.744039-05:00 alienstallion sudo:   mrb937 : TTY=pts/4 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/sbin/nginx -s reload
+2026-01-11T06:51:33.744650-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:51:33.752430-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T06:51:45.373483-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T06:55:01.383673-05:00 alienstallion CRON[24153]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T06:55:01.385850-05:00 alienstallion CRON[24153]: pam_unix(cron:session): session closed for user root
+2026-01-11T06:55:54.322368-05:00 alienstallion sudo:   mrb937 : TTY=pts/8 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/journalctl -u dnsmasq --since '1 hour ago'
+2026-01-11T06:55:54.323299-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:55:57.967637-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T06:56:01.420858-05:00 alienstallion sudo:   mrb937 : TTY=pts/8 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/nmap -sn 192.168.1.0/24
+2026-01-11T06:56:01.421631-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:56:03.971368-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T06:56:13.030105-05:00 alienstallion sudo:   mrb937 : TTY=pts/8 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/netstat -tulnp
+2026-01-11T06:56:13.030649-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:56:13.183371-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T06:56:20.608912-05:00 alienstallion sudo:   mrb937 : TTY=pts/8 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/journalctl -u nfs-kernel-server --since '1 hour ago'
+2026-01-11T06:56:20.609362-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:56:24.083874-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T06:56:31.189956-05:00 alienstallion sudo:   mrb937 : TTY=pts/8 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/journalctl -u scraper-orchestrator --since '30 minutes ago'
+2026-01-11T06:56:31.190551-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:56:40.942773-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/journalctl -u scraper-orchestrator --since '30 minutes ago' --no-pager
+2026-01-11T06:56:40.943282-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:56:40.956106-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T06:57:01.508715-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/journalctl -u dnsmasq --since today
+2026-01-11T06:57:01.509217-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:57:01.761307-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T06:57:35.266160-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/sbin/showmount -a localhost
+2026-01-11T06:57:35.267007-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:57:35.453977-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T06:57:58.500390-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/journalctl -u scraper-worker --since '30 minutes ago' --no-pager
+2026-01-11T06:57:58.500983-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:58:02.188789-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T06:58:31.469009-05:00 alienstallion sudo:   mrb937 : TTY=pts/2 ; PWD=/home/mrb937 ; USER=root ; COMMAND=/usr/sbin/auditd
+2026-01-11T06:58:31.469529-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:58:31.517188-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T06:58:43.500794-05:00 alienstallion sudo:   mrb937 : TTY=pts/2 ; PWD=/home/mrb937 ; USER=root ; COMMAND=/usr/bin/apt get chrootkit
+2026-01-11T06:58:43.501289-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:58:43.672290-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T06:58:52.375653-05:00 alienstallion sudo:   mrb937 : TTY=pts/2 ; PWD=/home/mrb937 ; USER=root ; COMMAND=/usr/bin/apt install chrootkit
+2026-01-11T06:58:52.376187-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T06:58:52.879762-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:00:01.390920-05:00 alienstallion CRON[29239]: pam_unix(cron:session): session opened for user mrb937(uid=1000) by mrb937(uid=0)
+2026-01-11T07:00:01.404704-05:00 alienstallion CRON[29239]: pam_unix(cron:session): session closed for user mrb937
+2026-01-11T07:03:23.889277-05:00 alienstallion sudo:   mrb937 : TTY=pts/2 ; PWD=/home/mrb937 ; USER=root ; COMMAND=/usr/bin/sh then sudo apt install crowdsec-firewall-bouncer-iptables
+2026-01-11T07:03:23.889813-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:03:23.891386-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:04:07.484641-05:00 alienstallion sudo:   mrb937 : TTY=pts/2 ; PWD=/home/mrb937 ; USER=root ; COMMAND=/usr/bin/curl -s https://install.crowdsec.net
+2026-01-11T07:04:07.485169-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:04:07.549105-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:05:01.408851-05:00 alienstallion CRON[33289]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T07:05:01.411049-05:00 alienstallion CRON[33289]: pam_unix(cron:session): session closed for user root
+2026-01-11T07:05:22.083759-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/sbin/ufw status verbose
+2026-01-11T07:05:22.084335-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:05:22.382418-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:05:27.554776-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/sbin/ufw default deny incoming
+2026-01-11T07:05:27.555330-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:05:27.711440-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:05:27.718502-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/sbin/ufw default allow outgoing
+2026-01-11T07:05:27.719131-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:05:27.805006-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:05:27.811939-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/sbin/ufw allow ssh
+2026-01-11T07:05:27.812535-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:05:28.010560-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:05:28.017113-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/sbin/ufw allow in on tailscale0
+2026-01-11T07:05:28.017687-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:05:28.280647-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:05:28.286977-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/sbin/ufw allow from 192.168.1.0/24
+2026-01-11T07:05:28.287483-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:05:28.546364-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:05:28.552638-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/sbin/ufw allow 8888/tcp
+2026-01-11T07:05:28.553267-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:05:28.715152-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:05:28.722203-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/sbin/ufw enable
+2026-01-11T07:05:28.722831-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:05:29.267093-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:05:34.926246-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/bash
+2026-01-11T07:05:34.926796-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:05:47.694899-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:05:47.701048-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/apt-get install -y crowdsec crowdsec-firewall-bouncer-iptables
+2026-01-11T07:05:47.701519-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:06:37.202386-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:06:42.560951-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/cscli status
+2026-01-11T07:06:42.561568-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:06:42.593475-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:06:46.520097-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/cscli metrics
+2026-01-11T07:06:46.520678-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:06:46.552069-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:07:04.725613-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/ls -la /mnt/pxe/nfs-root/home/dietpi/.ssh/ /mnt/pxe/nfs-root/root/.ssh/
+2026-01-11T07:07:04.726130-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:07:04.781676-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:07:10.478128-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/find /mnt/pxe/nfs-root/ -name authorized_keys
+2026-01-11T07:07:10.478602-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:07:11.802366-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:07:15.054073-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/grep 'ssh-rsa AAAAB3NzaC1yc' /mnt/pxe/nfs-root/home/mrb937/.ssh/authorized_keys
+2026-01-11T07:07:15.054746-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:07:15.160515-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:07:18.324911-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/cat /mnt/pxe/nfs-root/home/mrb937/.ssh/authorized_keys
+2026-01-11T07:07:18.325440-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:07:18.327447-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:07:24.030046-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/grep DHCPACK /var/log/syslog
+2026-01-11T07:07:24.030651-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:07:24.459421-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:07:26.975659-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/journalctl -u dnsmasq --since '2 hours ago'
+2026-01-11T07:07:26.976207-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:07:27.375886-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:07:30.909937-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/sbin/showmount -e localhost
+2026-01-11T07:07:30.910683-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:07:30.914543-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:07:30.920115-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/sbin/exportfs -v
+2026-01-11T07:07:30.920606-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:07:30.995134-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:07:31.002617-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/netstat -an
+2026-01-11T07:07:31.003251-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:07:31.017817-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:07:42.208267-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/ls -la /mnt/pxe/nfs-root/tmp/ /mnt/pxe/nfs-root/etc/cc.txt /mnt/pxe/nfs-root/etc/javae
+2026-01-11T07:07:42.208970-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:07:42.211454-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:07:48.989859-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/ls -la /mnt/pxe/nfs-root/home/dietpi/.ssh/
+2026-01-11T07:07:48.990566-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:07:48.992999-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:07:53.424011-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/cscli decisions list
+2026-01-11T07:07:53.424618-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:07:53.495449-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:08:52.291791-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/ls -la /mnt/pxe/nfs-root/home/
+2026-01-11T07:08:52.292574-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:08:52.295137-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:08:52.302205-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/ls -la /mnt/pxe/nfs-root/home/dietpi/
+2026-01-11T07:08:52.302902-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:08:52.305439-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:08:58.998625-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/mkdir -p /mnt/pxe/nfs-root/home/dietpi/.ssh /mnt/pxe/nfs-root/home/mrb937/.ssh /mnt/pxe/nfs-root/root/.ssh
+2026-01-11T07:08:58.999462-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:08:59.001841-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:08:59.008773-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/tee /mnt/pxe/nfs-root/home/dietpi/.ssh/authorized_keys /mnt/pxe/nfs-root/home/mrb937/.ssh/authorized_keys /mnt/pxe/nfs-root/root/.ssh/authorized_keys
+2026-01-11T07:08:59.009294-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:08:59.098636-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:08:59.106448-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/chmod 700 /mnt/pxe/nfs-root/home/dietpi/.ssh /mnt/pxe/nfs-root/home/mrb937/.ssh /mnt/pxe/nfs-root/root/.ssh
+2026-01-11T07:08:59.107087-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:08:59.109413-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:08:59.116668-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/chmod 600 /mnt/pxe/nfs-root/home/dietpi/.ssh/authorized_keys /mnt/pxe/nfs-root/home/mrb937/.ssh/authorized_keys /mnt/pxe/nfs-root/root/.ssh/authorized_keys
+2026-01-11T07:08:59.118312-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:08:59.122085-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:08:59.130259-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/chown -R 1000:1000 /mnt/pxe/nfs-root/home/dietpi/.ssh /mnt/pxe/nfs-root/home/mrb937/.ssh
+2026-01-11T07:08:59.130965-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:08:59.134003-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:08:59.140300-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/nmap -sn 192.168.1.0/24
+2026-01-11T07:08:59.140808-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:09:01.907780-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:09:16.117554-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/ls -ld /mnt/pxe/nfs-root/home/mrb937/.ssh
+2026-01-11T07:09:16.118557-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:09:16.122707-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:09:16.128983-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/cat /mnt/pxe/nfs-root/home/mrb937/.ssh/authorized_keys
+2026-01-11T07:09:16.129666-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:09:16.131920-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:09:19.392297-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/sbin/exportfs -ra
+2026-01-11T07:09:19.392872-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:09:19.394990-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:09:42.836080-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/ls -la /mnt/pxe/nfs-root/tmp/cc.txt /mnt/pxe/nfs-root/tmp/javae /mnt/pxe/nfs-root/etc/cc.txt /mnt/pxe/nfs-root/etc/javae
+2026-01-11T07:09:42.836679-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:09:42.839211-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:09:46.487927-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/nmap -sn 192.168.1.0/24
+2026-01-11T07:09:46.488361-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:09:48.424878-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:10:43.526249-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/nmap -sn 192.168.1.70-75
+2026-01-11T07:10:43.526765-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:10:44.089535-05:00 alienstallion sudo:   mrb937 : TTY=pts/12 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/nmap -p 22,8022 192.168.1.71 192.168.1.72
+2026-01-11T07:10:44.090041-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:10:45.523867-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:10:45.917879-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:10:53.435495-05:00 alienstallion sudo:   mrb937 : TTY=pts/12 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/nmap -sn 192.168.1.72 192.168.1.31
+2026-01-11T07:10:53.436051-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:10:54.729616-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:10:59.932206-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/nmap -sn 192.168.1.31
+2026-01-11T07:10:59.932660-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:11:00.088066-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:11:02.104733-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/nmap -p 8022 192.168.1.31
+2026-01-11T07:11:02.105361-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:11:03.673129-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:15:01.415997-05:00 alienstallion CRON[46593]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+2026-01-11T07:15:01.417990-05:00 alienstallion CRON[46593]: pam_unix(cron:session): session closed for user root
+2026-01-11T07:17:03.768031-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/netstat -anp
+2026-01-11T07:17:03.768624-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:17:03.819934-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:17:06.663982-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/netstat -unp
+2026-01-11T07:17:06.664539-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:17:06.703380-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:18:47.895355-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/nmap -p 8022 192.168.1.31
+2026-01-11T07:18:47.895892-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:18:48.662880-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
+2026-01-11T07:20:19.764380-05:00 alienstallion sudo:   mrb937 : TTY=pts/10 ; PWD=/mnt/websites/1776 ; USER=root ; COMMAND=/usr/bin/journalctl --since '2026-01-10 18:00:00'
+2026-01-11T07:20:19.765015-05:00 alienstallion sudo: pam_unix(sudo:session): session opened for user root(uid=0) by mrb937(uid=1000)
+2026-01-11T07:20:36.684325-05:00 alienstallion sudo: pam_unix(sudo:session): session closed for user root
